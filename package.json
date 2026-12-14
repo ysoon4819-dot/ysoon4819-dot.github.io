@@ -1,0 +1,12 @@
+{
+  "name": "yamsoon-ppt-lab",
+  "private": true,
+  "type": "module",
+  "description": "얌순이 피피티 연구소 상품 · 의뢰 소개 사이트",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "serve": "node src/serve.mjs",
+    "dev": "node src/build.mjs && node src/serve.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

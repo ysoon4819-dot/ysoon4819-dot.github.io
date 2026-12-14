@@ -1,0 +1,43 @@
+{
+  "wall": [
+    "img/show/bold-01.jpg",
+    "img/show/s-005.jpg",
+    "img/show/v-bars-red.jpg",
+    "img/show/mod-10.jpg",
+    "img/show/ir-01.jpg",
+    "img/show/co-01.jpg",
+    "img/show/gd-02.jpg",
+    "img/show/v-why-us.jpg",
+    "img/show/pc-01.jpg",
+    "img/show/dg-40.jpg",
+    "img/show/nb-40.jpg",
+    "img/show/ye-05.jpg"
+  ],
+  "proposal": [
+    "img/show/bold-01.jpg",
+    "img/show/ir-01.jpg",
+    "img/show/dg-40.jpg",
+    "img/show/re-05.jpg",
+    "img/show/gov-12.jpg",
+    "img/show/m-21.jpg"
+  ],
+  "portfolio": [
+    "img/show/pf-l-korea-01.jpg",
+    "img/show/pf-d-ux-01.jpg",
+    "img/show/pf-a-warm-01.jpg",
+    "img/show/pf-e-dark-01.jpg",
+    "img/show/pf-c-pop-01.jpg",
+    "img/show/pf-f-arch-01.jpg"
+  ],
+  "beforeAfter": "img/show/before-after.jpg",
+  "featured": [
+    "newyear",
+    "portfolio500",
+    "bid102",
+    "modern100",
+    "pm164",
+    "bizplan120",
+    "quiz142",
+    "allinone500"
+  ]
+}
