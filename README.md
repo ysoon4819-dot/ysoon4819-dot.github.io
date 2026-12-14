@@ -65,4 +65,4 @@ node src/serve.mjs
 1. GitHub 에 저장소를 만들고 이 폴더를 올립니다 (GitHub Desktop: **Add local repository → Publish repository**).
 2. 저장소 **Settings → Pages → Build and deployment → Source: GitHub Actions**
 3. **Settings → Collaborators → Add people** 로 동료 초대
-4. 배포 주소(`https://<계정>.github.io/yamsoon-ppt-lab/`)가 나오면 `site.json` 의 `siteUrl` 을 그 주소로 바꿔 올립니다.
+4. 배포 주소(`https://ysoon4819-dot.github.io/`, 저장소 이름이 `ysoon4819-dot.github.io` 라 주소 뒤에 경로가 붙지 않음)가 나오면 `site.json` 의 `siteUrl` 을 그 주소로 바꿔 올립니다.
