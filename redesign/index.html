@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>얌순이 PPT 연구소 홈 시안</title>
+<meta name="claude:search" content="PPT 템플릿을 파는 사이트의 홈 리디자인 시안입니다. 첫 화면과 장점 카드는 Apple Keynote 소개 페이지, 템플릿 목록은 Pitch 템플릿 갤러리, 시즌 행사와 맞춤 제작은 teenage engineering 의 검은 바탕 타일을 기준으로 지었습니다.">
+<link href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+<style>
+/* 기준: Apple Keynote(메뉴 · 첫 화면 · 장점 카드 · 구매 안내) / Pitch 템플릿(목록) / teenage engineering(시즌 행사 · 맞춤 제작) */
+:root{color-scheme:light;--k:#1d1d1f;--mu:#6e6e73;--g:#f5f5f7;--ln:#d2d2d7;--lk:#0066cc;--y:#ffdd3c;--f:"Pretendard Variable",Pretendard,system-ui,sans-serif;--w1:980px;--w2:1148px}
+*{box-sizing:border-box;min-width:0}
+html.lenis{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:#fff;color:var(--k);font:17px/1.47 var(--f);letter-spacing:-.022em;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+a{color:inherit}img{display:block}
+button,input,select{font-family:inherit;color:inherit;letter-spacing:inherit}
+.in1{width:min(var(--w1),100% - 44px);margin:0 auto}
+.in2{width:min(var(--w2),100% - 32px);margin:0 auto}
+.lk{color:var(--lk);text-decoration:none}.lk:hover{text-decoration:underline}
+.lk::after{content:" ›"}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 18px;border-radius:999px;background:var(--k);color:#fff;font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--k);cursor:pointer;white-space:nowrap}
+.pill:hover{background:#3a3a3c}
+.pill.lt{background:transparent;color:var(--k)}.pill.lt:hover{background:var(--k);color:#fff}
+:focus-visible{outline:2px solid var(--lk);outline-offset:2px}
+.ico{width:76px;height:76px;border-radius:18px;background:var(--y);display:grid;place-items:center;font-size:40px;font-weight:700;letter-spacing:-.04em;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.08)}
+.ico.sm{width:28px;height:28px;border-radius:8px;font-size:14px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+
+/* 메뉴 (Keynote 지역 메뉴) */
+.ln{position:sticky;top:0;z-index:50;height:52px;background:rgba(255,255,255,.8);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.12)}
+.ln .in1{height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.ln b{font-size:21px;font-weight:600;letter-spacing:-.03em}
+.ln nav{display:flex;align-items:center;gap:22px;font-size:12px}
+.ln nav a{text-decoration:none;color:rgba(0,0,0,.8)}.ln nav a:hover{color:var(--lk)}
+.ln.on-dk{background:rgba(22,22,23,.8);border-bottom-color:rgba(255,255,255,.1);color:#f5f5f7}.ln.on-dk nav a{color:rgba(255,255,255,.8)}.ln.on-dk nav .pill{background:#f5f5f7;color:#1d1d1f}
+.ln{transition:background .3s}
+.ln nav .pill{min-height:28px;padding:0 12px;font-size:12px;color:#fff}
+@media(max-width:760px){.ln nav a:not(.pill){display:none}.ln b{font-size:17px}}
+
+/* 첫 화면 (Keynote) */
+#hero{padding:56px 0 0;text-align:center;overflow:hidden}
+#hero .ico{margin:0 auto}
+#hero h1{margin-top:24px;font-size:clamp(40px,5.6vw,80px);font-weight:600;line-height:1.15;letter-spacing:-.045em}
+.dv{position:relative;width:min(1180px,100% - 32px);margin:64px auto 0;padding-bottom:3%}
+.dv .mbp{width:76%}
+.dv .ipd{position:absolute;right:0;bottom:0;width:38%}
+@media(max-width:760px){.dv .mbp{width:88%}.dv .ipd{width:46%;bottom:-2%}}
+/* 맥북 */
+.mbp{container-type:inline-size;position:relative}
+.mbp-lid{position:relative;background:#0b0b0c;border-radius:3.2cqw 3.2cqw .7cqw .7cqw;padding:2.2cqw 2.2cqw 2.7cqw;box-shadow:inset 0 0 0 .14cqw #2b2b2e,0 0 0 .2cqw #c9cacd,0 0 0 .3cqw #8f9195}
+.mbp-lid::before{content:"";position:absolute;top:.85cqw;left:50%;width:.55cqw;height:.55cqw;margin-left:-.275cqw;border-radius:50%;background:radial-gradient(circle at 35% 35%,#3b4a5e,#121820 70%);box-shadow:0 0 0 .1cqw #1b1b1d}
+.mbp-scr{position:relative;aspect-ratio:16/10;border-radius:.8cqw .8cqw .15cqw .15cqw;overflow:hidden;background:#fff}
+.mbp-base{position:relative;height:1.8cqw;margin:0 -6.5cqw;border-radius:.15cqw .15cqw 3cqw 3cqw/.15cqw .15cqw 1.8cqw 1.8cqw;background:linear-gradient(180deg,#f4f4f5 0,#dcdddf 22%,#c4c6c9 60%,#9d9fa3 92%,#7e8084 100%);box-shadow:inset 0 .12cqw 0 #fff}
+.mbp-base::before{content:"";position:absolute;top:0;left:50%;width:14cqw;margin-left:-7cqw;height:.8cqw;border-radius:0 0 1.1cqw 1.1cqw;background:linear-gradient(#a8aaae,#d3d4d7)}
+.mbp-base::after{content:"";position:absolute;left:3%;right:3%;top:100%;height:2.2cqw;background:radial-gradient(50% 100% at 50% 0,rgba(0,0,0,.32),rgba(0,0,0,0));pointer-events:none}
+/* 태블릿 */
+.ipd{container-type:inline-size;position:relative}
+.ipd-f{position:relative;background:#0b0b0c;border-radius:5cqw;padding:2.9cqw;box-shadow:inset 0 0 0 .2cqw #2b2b2e,0 0 0 .5cqw #d3d4d6,0 0 0 .7cqw #9a9ca0,0 6cqw 10cqw -4cqw rgba(0,0,0,.5)}
+.ipd-f::before{content:"";position:absolute;top:1.1cqw;left:50%;width:.8cqw;height:.8cqw;margin-left:-.4cqw;border-radius:50%;background:radial-gradient(circle at 35% 35%,#3b4a5e,#121820 70%)}
+.ipd-scr{position:relative;aspect-ratio:1.43;border-radius:2.3cqw;overflow:hidden;background:#1c1c1e}
+.pencil{position:absolute;right:8%;width:62%;top:-3.3cqw;height:2.3cqw;border-radius:1.15cqw .3cqw .3cqw 1.15cqw;background:linear-gradient(#fff 0,#f1f1f2 45%,#d2d3d6 100%);box-shadow:0 .4cqw .8cqw rgba(0,0,0,.12)}
+.pencil::after{content:"";position:absolute;left:100%;top:0;bottom:0;width:7cqw;background:linear-gradient(#fafafa,#d6d7d9);clip-path:polygon(0 0,100% 42%,100% 58%,0 100%)}
+.mbp-scr::after,.ipd-scr::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(120deg,rgba(255,255,255,.05) 0,rgba(255,255,255,0) 42%)}
+/* 화면 속 편집 화면 */
+.edt{position:absolute;inset:0;display:flex;flex-direction:column;font-size:1cqw;letter-spacing:0;color:#1d1d1f;text-align:left}
+.edt-top{flex:none;height:4.6cqw;display:flex;align-items:center;gap:.9cqw;padding:0 1.6cqw;background:#f6f6f7;border-bottom:1px solid #dfdfe2}
+.edt-top i{width:1cqw;height:1cqw;border-radius:50%;background:#d1d1d5;flex:none}
+.edt-top b{flex:1;text-align:center;font-weight:600;font-size:1.05cqw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.edt-top u{width:2cqw;height:1.4cqw;border-radius:.3cqw;background:#e3e3e6;flex:none}
+.edt-body{flex:1;min-height:0;display:grid;grid-template-columns:14cqw minmax(0,1fr)}
+.edt-rail{background:#fbfbfc;border-right:1px solid #e3e3e6;padding:1.2cqw .9cqw;display:flex;flex-direction:column;gap:1.1cqw;overflow:hidden}
+.edt-rail figure{display:flex;gap:.6cqw;font-size:.75cqw;color:#8e8e93}
+.edt-rail img{width:100%;min-width:0;aspect-ratio:16/9;object-fit:cover;border-radius:.25cqw;box-shadow:0 0 0 1px #e2e2e5}
+.edt-rail .on img{outline:.22cqw solid #0a84ff;outline-offset:.12cqw}
+.edt-main{display:flex;align-items:center;justify-content:center;background:#ebebed;padding:2.6cqw}
+.edt-main .sl{box-shadow:0 .3cqw 1.4cqw rgba(0,0,0,.16)}
+.ipd .edt{color:#f2f2f7}
+.ipd .edt-top{height:6.4cqw;background:#1c1c1e;border-color:#2c2c2e}.ipd .edt-top b{font-size:1.5cqw}.ipd .edt-top i,.ipd .edt-top u{background:#3a3a3c}
+.ipd .edt-top i{display:none}.ipd .edt-top u{width:2.6cqw;height:1.8cqw}
+.ipd .edt-body{grid-template-columns:17cqw minmax(0,1fr)}
+.ipd .edt-rail{background:#161617;border-color:#2c2c2e;padding:1.6cqw 1.2cqw;gap:1.4cqw}.ipd .edt-rail figure{font-size:1cqw;color:#8e8e93}.ipd .edt-rail img{box-shadow:none}
+.ipd .edt-main{background:#000;padding:2.6cqw}
+.sl{position:relative;aspect-ratio:16/9;overflow:hidden;background:#222;cursor:pointer;display:block;width:100%;padding:0;border:0}
+.sl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s}
+.sl img.on{opacity:1}
+.hp{margin:56px auto 0;max-width:820px;font-size:clamp(19px,1.7vw,24px);line-height:1.46;padding:0 22px}
+.hl{margin-top:22px;display:flex;justify-content:center;gap:34px;flex-wrap:wrap;font-size:clamp(17px,1.5vw,21px);padding:0 22px}
+.hs{margin:40px auto 0;width:min(560px,100% - 44px)}
+.srch{display:flex;gap:8px}
+.srch input{flex:1;font-size:16px;min-height:44px;padding:0 16px;border:1px solid var(--ln);border-radius:10px;background:#fff;outline:0}
+.srch input:focus{border-color:var(--lk);box-shadow:0 0 0 3px rgba(0,102,204,.15)}
+.srch .pill{min-height:44px;border-radius:10px;padding:0 20px}
+.pop{margin-top:12px;display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mu)}
+.pop button{border:0;background:none;padding:0;font-size:13px;color:var(--k);cursor:pointer}.pop button:hover{color:var(--lk);text-decoration:underline}
+
+/* 장점 카드 (Keynote 회색 띠 + 흰 카드) */
+#why{background:var(--g);padding:clamp(70px,9vw,120px) 0}
+#reel{margin-top:clamp(80px,10vw,140px)}
+#why .lead{font-size:clamp(19px,1.7vw,24px);line-height:1.46;max-width:820px}
+.cd{background:#fff;border-radius:28px;overflow:hidden;margin-top:24px;padding:clamp(36px,4.6vw,64px) clamp(24px,5vw,74px) 0}
+.cd h3{font-size:clamp(28px,2.8vw,40px);font-weight:600;line-height:1.1;letter-spacing:-.04em}
+.cd>p{margin-top:16px;font-size:clamp(17px,1.4vw,19px);line-height:1.42;max-width:586px}
+.cd .lk{display:inline-block;margin-top:14px}
+.cd .vis{margin:clamp(36px,4vw,56px) auto 0;width:min(820px,100%)}
+/* 카드 1: 태블릿 속 장표 목록 */
+.ui{background:#1c1c1e;padding:3.2cqw 3.4cqw;color:#fff;text-align:left;letter-spacing:0}
+.ui-h{display:flex;justify-content:space-between;font-size:1.7cqw;color:#8e8e93}.ui-h b{color:#fff;font-weight:600}
+.ui-t{margin-top:3cqw;font-size:2.2cqw;font-weight:600}
+.ui-r{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2.4cqw 2cqw;margin-top:1.6cqw}
+.ui-r figure{font-size:1.4cqw;color:#8e8e93}
+.ui-r img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin-bottom:6px}
+.ui-r figure:first-child img{outline:2px solid #0a84ff;outline-offset:2px}
+/* 카드 2: 노트북 속 장표 넘기기 */
+.vis.crop{height:clamp(200px,32vw,420px);overflow:hidden;padding-top:12px}
+.vis.crop .ipd{width:min(820px,100%);margin:0 auto}
+.ipd-scr .ui{position:absolute;inset:0;border-radius:0}
+.cd .vis .mbp{width:min(720px,92%);margin:0 auto}
+.show{position:absolute;inset:0;background:#000;display:flex;align-items:center;justify-content:center}
+.show .sl{width:100%}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;width:min(560px,90%);margin:22px auto 0;padding-bottom:clamp(30px,4vw,56px);font-size:13px;color:var(--mu)}
+.bar i{display:block;height:3px;background:#d2d2d7;border-radius:2px;flex:1;overflow:hidden}
+.bar i b{display:block;height:100%;width:0;background:var(--k)}
+/* 숫자 카드 4개 */
+.nm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:24px}
+.nm .cd{margin:0;padding:clamp(30px,3.4vw,48px)}
+.nm small{display:block;font-size:14px;color:var(--mu);font-weight:500}
+.nm b{display:block;margin-top:8px;font-size:clamp(44px,4.6vw,64px);font-weight:600;letter-spacing:-.05em;line-height:1}
+.nm b span{font-size:.45em;letter-spacing:-.02em;margin-left:4px}
+.nm p{margin-top:12px;font-size:17px;color:var(--mu)}
+@media(max-width:760px){.nm{grid-template-columns:minmax(0,1fr)}.ui-r{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 템플릿 목록 (Pitch) */
+#shop{padding:clamp(80px,9vw,120px) 0}
+#shop .hd{text-align:center}
+#shop h2{font-size:30px;font-weight:600;letter-spacing:-.03em}
+#shop .hd p{margin:10px auto 0;font-size:15px;color:var(--mu);max-width:34em}
+#shop .srch{width:min(500px,100%);margin:24px auto 0}
+.bar2{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-top:40px;padding:12px 0;border-top:1px solid #ececef;border-bottom:1px solid #ececef}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.chips button{flex:none;border:0;border-radius:999px;background:#f3f4f6;padding:7px 13px;font-size:13px;cursor:pointer;color:#3f4250}
+.chips button:hover{background:#e7e8eb}
+.chips button[aria-selected=true]{background:var(--k);color:#fff}
+.chips button sup{font-size:10px;margin-left:3px;opacity:.6;top:-.3em}
+.opt{display:flex;gap:16px;align-items:center;font-size:13px;color:#3f4250}
+.opt label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.opt select{font-size:13px;border:1px solid var(--ln);border-radius:8px;padding:5px 8px;background:#fff}
+.sh-q,.sh-note{margin:22px 0 0;font-size:14px;color:#3f4250}
+.sh-note{padding:12px 16px;background:var(--g);border-radius:10px}
+.sh-q button{border:0;background:none;color:var(--lk);cursor:pointer;font-size:14px;margin-left:8px}
+#shMore[hidden],.sh-note[hidden],.sh-q[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px;margin-top:36px}
+.grid>p{grid-column:1/-1;text-align:center;color:var(--mu)}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 16px}}
+.tc-i{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:8px;box-shadow:0 0 0 1px rgba(0,0,0,.07);overflow:hidden;border:0;padding:0;background:var(--g);cursor:pointer}
+.tc-i img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.tc-i:hover img{transform:scale(1.03)}
+.tc-i .bd{position:absolute;left:12px;top:12px;background:#fff;color:var(--k);font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.tc-c{display:flex;gap:10px;align-items:flex-start;margin-top:12px}
+.tc-c .ico{flex:none;margin-top:1px}
+.tc-c div{flex:1}
+.tc h3{font-size:14px;font-weight:600;line-height:1.35;letter-spacing:-.02em}
+.tc h3 a{text-decoration:none}.tc h3 a:hover{text-decoration:underline}
+.tc-c p{font-size:13px;color:var(--mu);margin-top:2px}
+.tc-c em{font-style:normal;font-size:14px;font-weight:600;white-space:nowrap}
+.tc-b{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 0 38px;font-size:13px}
+@media(max-width:760px){.tc-c{flex-wrap:wrap}.tc-c em{flex-basis:100%;padding-left:38px}.tc-b{flex-direction:column;gap:4px}}
+.more{display:flex;justify-content:center;margin-top:50px}
+.more .pill{min-height:44px;padding:0 26px;font-size:15px}
+
+/* 시즌 행사 · 맞춤 제작 (teenage engineering) */
+.te{background:#000;color:#e5e5e5;font-weight:200;letter-spacing:0}
+#season{padding-top:clamp(70px,8vw,110px)}
+.te-t{text-align:center;font-size:clamp(16px,1.4vw,19px);line-height:1.45;font-weight:200;padding:0 20px;max-width:760px;margin:0 auto;text-wrap:balance}
+.te-t b{font-weight:400;color:#fff}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;margin-top:clamp(40px,5vw,64px);background:#000}
+.hs-track.tiles{display:flex;margin-top:0}
+.tl{position:relative;display:flex;flex-direction:column;background:#e4e4e4;overflow:hidden;border:0;padding:0;cursor:pointer;color:#111;text-align:left}
+.tl img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;transition:transform .8s}
+.tl:hover img,.tl:focus-visible img{filter:none;transform:scale(1.03)}
+.tl .no{position:absolute;right:12px;top:10px;font-size:13px;font-weight:300;background:rgba(228,228,228,.9);padding:1px 6px;border-radius:3px}
+.tl .cap{position:relative;z-index:1;padding:10px 12px;background:#e4e4e4;font-size:13px;font-weight:300;display:flex;justify-content:space-between;gap:8px}
+.tl .cap b{font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.use{width:min(760px,100% - 40px);margin:clamp(50px,6vw,80px) auto 0;font-size:15px;font-weight:200}
+.use p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:12px 0;border-top:1px solid #2a2a2a}
+.use p:last-child{border-bottom:1px solid #2a2a2a}
+.use button{border:0;background:none;color:#fff;font-weight:400;text-align:left;cursor:pointer;padding:0;font-size:15px}
+.use button:hover{text-decoration:underline}
+.use span{color:#9a9a9a}
+#custom{padding:clamp(110px,12vw,170px) 0 0}
+.tiles.w8 .tl{background:#111}
+
+.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,5vw,80px);width:min(var(--w1),100% - 44px);margin:clamp(60px,7vw,100px) auto 0}
+.svc h3{font-size:22px;font-weight:300;color:#fff;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.svc h3 small{font-size:12px;font-weight:400;border:1px solid #777;border-radius:999px;padding:2px 9px;color:#ccc}
+.svc .q1{margin-top:6px;font-size:17px;color:#bdbdbd}
+.svc ul{list-style:none;padding:0;margin:18px 0 0;font-size:15px}
+.svc li{padding:9px 0;border-top:1px solid #2a2a2a}
+.svc .bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.te .pill{background:#e5e5e5;color:#000;border-color:#e5e5e5;font-weight:400}
+.te .pill.lt{background:transparent;color:#e5e5e5;border-color:#666}
+.te .pill:hover{background:#fff}.te .pill.lt:hover{background:#e5e5e5;color:#000}
+.flow{list-style:none;padding:0;width:min(var(--w1),100% - 44px);margin:clamp(60px,7vw,90px) auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;counter-reset:f}
+.flow li{background:#111;padding:20px 18px 22px;font-size:14px;color:#9a9a9a;position:relative;counter-increment:f}
+.flow li::before{content:counter(f);position:absolute;right:12px;top:10px;font-size:12px;color:#666}
+.flow b{display:block;font-size:17px;font-weight:400;color:#fff;margin-bottom:6px}
+.faq{text-align:center;margin-top:34px;padding-bottom:clamp(90px,10vw,140px);font-size:15px}
+.faq a{color:#e5e5e5}
+@media(max-width:760px){.svc{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 구매 안내 (Keynote 새로운 기능 목록) */
+#guide{padding:clamp(80px,9vw,120px) 0}
+#guide h2,#rev h2{font-size:clamp(28px,2.8vw,40px);font-weight:600;letter-spacing:-.04em}
+.gl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(30px,5vw,80px);margin-top:36px;border-top:1px solid var(--ln)}
+.gl div{padding:24px 0;border-bottom:1px solid var(--ln)}
+.gl small{display:block;font-size:12px;font-weight:600;color:#b64400}
+.gl b{display:block;margin-top:4px;font-size:17px;font-weight:600}
+.gl p{margin-top:6px;font-size:14px;color:var(--mu);line-height:1.5}
+.gl a{color:var(--lk);text-decoration:none}.gl a:hover{text-decoration:underline}
+@media(max-width:760px){.gl{grid-template-columns:minmax(0,1fr)}}
+
+/* 후기 */
+#rev{background:var(--g);padding:clamp(80px,9vw,120px) 0}
+#rev .sub{margin-top:10px;font-size:15px;color:var(--mu);max-width:44em}
+.qg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.q{background:#fff;border-radius:18px;padding:28px 26px;font-size:17px;line-height:1.5}
+.q small{display:block;margin-top:14px;font-size:13px;color:var(--mu)}
+@media(max-width:900px){.qg{grid-template-columns:minmax(0,1fr)}}
+
+/* 끝 */
+#end{padding:clamp(90px,10vw,140px) 0 0;text-align:center}
+#end h2{font-size:clamp(34px,4.4vw,64px);font-weight:600;line-height:1.12;letter-spacing:-.045em}
+#end>.in1>p{margin:18px auto 0;max-width:640px;font-size:clamp(17px,1.4vw,21px);color:var(--mu)}
+#end .hl{margin-top:26px}
+.ed{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:clamp(60px,7vw,90px);text-align:left}
+.ed .cd{margin:0;padding:clamp(30px,3.4vw,48px);background:var(--g)}
+.ed .cd h3{font-size:clamp(22px,2vw,28px)}
+.ed .cd>p{font-size:15px;color:var(--mu)}
+.ed .srch{margin-top:20px}
+.ed .bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+@media(max-width:760px){.ed{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--g);margin-top:clamp(70px,8vw,110px);padding:30px 0 40px;font-size:12px;color:var(--mu);text-align:left}
+.fc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding-bottom:22px;border-bottom:1px solid var(--ln)}
+.fc b{display:block;color:var(--k);font-weight:600;margin-bottom:8px}
+.fc a{display:block;text-decoration:none;color:#424245;padding:2px 0}.fc a:hover{text-decoration:underline}
+footer .note{margin-top:16px}
+@media(max-width:760px){.fc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* 스크롤 구간 (Apple 제품 페이지 방식) */
+.dk{background:#000;color:#f5f5f7}
+.rw{position:relative;height:190vh}
+.rw-in{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rw-big{margin:0;font-size:clamp(64px,15vw,240px);font-weight:700;letter-spacing:-.055em;line-height:1;white-space:nowrap;background:linear-gradient(180deg,#fff 30%,#8e8e93);-webkit-background-clip:text;background-clip:text;color:transparent;will-change:transform,opacity}
+.rl{width:min(900px,100% - 44px);margin:0 auto;padding:6vh 0 22vh}
+.rl small{display:block;font-size:17px;font-weight:600;color:#86868b;margin-bottom:14px}
+.rl p{margin:0;font-size:clamp(28px,3.6vw,48px);font-weight:600;line-height:1.2;letter-spacing:-.035em}
+.rl p span{opacity:.18;transition:opacity .2s}
+.zm{position:relative}
+.zm-in{height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;gap:clamp(18px,3vh,34px)}
+.zm .mbp{width:min(980px,84vw,(100vh - 260px)*1.48);transform-origin:50% 46%;will-change:transform}
+.zm .mbp-lid{box-shadow:inset 0 0 0 .14cqw #2b2b2e,0 0 0 .2cqw #4a4a4d,0 0 0 .3cqw #2a2a2c}
+.zm .mbp-base{background:linear-gradient(180deg,#9c9ea2 0,#6f7175 30%,#4a4b4e 70%,#2a2b2d 100%);box-shadow:inset 0 .12cqw 0 #b9bbbe}
+.zm .mbp-base::before{background:linear-gradient(#3a3b3e,#6a6b6e)}
+.zm .mbp-base::after{background:radial-gradient(50% 100% at 50% 0,rgba(255,255,255,.08),rgba(255,255,255,0))}
+.zm-cap{text-align:center;min-height:120px}
+.zm-cap small{display:block;font-size:14px;font-weight:600;color:#86868b}
+.zm-cap b{display:block;margin-top:6px;font-size:clamp(24px,2.6vw,36px);font-weight:600;letter-spacing:-.03em}
+.zm-cap p{margin:6px 0 0;font-size:15px;color:#a1a1a6}
+.zm-cap .bt{display:flex;gap:16px;justify-content:center;align-items:center;margin-top:12px;font-size:15px}
+.zm-cap .bt em{font-style:normal;font-weight:600}
+.zm-cap .lk{color:#2997ff}
+.zm-dots{display:flex;gap:8px;justify-content:center}
+.zm-dots i{width:8px;height:8px;border-radius:50%;background:#424245;transition:background .3s,width .3s}
+.zm-dots i.on{background:#f5f5f7;width:24px;border-radius:4px}
+.nm2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;width:min(1080px,100% - 44px);margin:0 auto;padding:16vh 0 18vh;text-align:center}
+.nm2 b{display:block;white-space:nowrap;font-size:clamp(34px,4.6vw,66px);font-weight:600;letter-spacing:-.05em;line-height:1;background:linear-gradient(180deg,#fff,#a1a1a6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nm2 b span{font-size:.42em;letter-spacing:-.02em;margin-left:3px}
+.nm2 small{display:block;margin-top:12px;font-size:14px;color:#86868b;line-height:1.4}
+@media(max-width:760px){.nm2{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}}
+/* 맞춤 제작 가로 스크롤 */
+.hs-wrap{overflow:hidden;margin-top:clamp(40px,5vw,64px)}
+.hs-track{display:flex;gap:2px;width:max-content;will-change:transform}
+.hs-track .tl{width:clamp(300px,38vw,620px);flex:none}
+@media (prefers-reduced-motion:reduce){.rw{height:auto}.rw-in{position:static;height:60vh}.rl p span{opacity:1}.hs-wrap{overflow-x:auto}}
+
+/* 3D 무대 */
+.stg{position:relative;height:1000vh;background:#000}
+.stg-in{position:sticky;top:0;height:100vh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,rgba(0,0,0,.9) 0,rgba(0,0,0,.55) 22%,rgba(0,0,0,0) 42%)}.stg.nogl .scrim{display:none}
+.cp{position:absolute;opacity:0;color:#f5f5f7;transform:translateY(var(--y,0));pointer-events:none}
+.cp a{pointer-events:none;color:#2997ff;text-decoration:none}.cp.vis a{pointer-events:auto}
+.cp small{display:block;font-size:15px;font-weight:600;color:#86868b}
+.cp h3{margin:8px 0 0;font-size:clamp(28px,3.2vw,48px);font-weight:600;letter-spacing:-.035em;line-height:1.12}
+.cp p{margin:12px auto 0;max-width:560px;font-size:16px;color:#a1a1a6;line-height:1.55}
+.cp .bt{display:flex;gap:18px;justify-content:center;align-items:center;font-size:16px}.cp .bt b{color:#f5f5f7}
+.cp.big::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(62% 46% at 50% 50%,rgba(0,0,0,.9),rgba(0,0,0,.62) 55%,rgba(0,0,0,.18) 90%)}
+.cp.big{isolation:isolate;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 22px}
+.cp.big p{margin:0;max-width:none;font-size:clamp(64px,13vw,210px);font-weight:700;letter-spacing:-.055em;line-height:1;background:linear-gradient(180deg,#fff 30%,#8e8e93);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cp.big small{margin-top:18px;font-size:clamp(15px,1.4vw,19px);color:#a1a1a6}
+.cp.lo{left:0;right:0;bottom:8vh;text-align:center;padding:0 22px}
+.cp.side{left:max(22px,(100% - 1180px)/2);top:50%;width:min(380px,30vw);margin-top:-90px}
+.cp.side p{margin-left:0}
+.sw{display:flex;gap:18px;justify-content:center;margin-top:16px}
+.sw i{font-style:normal;font-size:13px;color:#86868b;display:flex;align-items:center;gap:7px;transition:color .3s}
+.sw i::before{content:'';width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #000,0 0 0 3px rgba(255,255,255,0);transition:box-shadow .3s}
+.sw i.on{color:#f5f5f7}.sw i.on::before{box-shadow:0 0 0 2px #000,0 0 0 3.5px #f5f5f7}
+.lbl span{position:absolute;left:0;top:0;opacity:0;font-size:15px;font-weight:600;color:#f5f5f7;white-space:nowrap;pointer-events:none;padding-left:14px}
+.lbl span::before{content:'';position:absolute;left:0;top:5px;width:6px;height:6px;border-radius:50%;background:#2997ff}
+.lbl span em{display:block;font-style:normal;font-weight:400;font-size:12px;color:#86868b;margin-top:2px}
+.prog{position:absolute;left:50%;bottom:22px;width:96px;height:2px;border-radius:1px;background:#2c2c2e;transform:translateX(-50%);overflow:hidden}.prog i{display:block;height:100%;width:0;background:#f5f5f7}
+.nogl-f{display:none}
+.stg.nogl{height:auto}.stg.nogl .stg-in{position:static;height:auto;padding:12vh 22px 4vh}.stg.nogl #gl,.stg.nogl .lbl,.stg.nogl .prog{display:none}
+.stg.nogl .cp{position:static;opacity:1;transform:none;margin:0 auto 9vh;width:auto;text-align:center;max-width:760px}.stg.nogl .cp a{pointer-events:auto}
+.stg.nogl .cp.big p{font-size:clamp(56px,11vw,160px)}
+.stg.nogl .nogl-f{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:1180px;margin:0 auto 9vh}.stg.nogl .nogl-f img{width:100%;display:block}
+@media(max-width:760px){.cp.side{left:22px;right:22px;width:auto;top:auto;bottom:calc(8vh + 70px);margin:0;text-align:center}.cp.side p{margin-left:auto}.cp.lo{bottom:calc(8vh + 70px)}.cp h3{font-size:26px}.cp p{font-size:15px}.cp.side h3 br{display:none}.stg{height:900vh}.stg.nogl .nogl-f{grid-template-columns:1fr}.lbl span em{display:none}}
+/* 조명: Apple 처럼 바탕은 검게, 빛은 장표에서 나오게 */
+.cp.big p{filter:drop-shadow(0 2px 24px rgba(0,0,0,.8))}
+.nm2 b{filter:drop-shadow(0 0 18px rgba(255,255,255,.18))}
+#season,#custom{background:radial-gradient(60% 34% at 50% 0,rgba(255,255,255,.07),transparent 70%),#000}
+.te .tiles{background:transparent;gap:14px;padding:0 14px}
+.te .tl{background:transparent;color:#f2f2f2;overflow:visible;isolation:isolate}
+.te .tl .im{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.08),inset 0 1px 0 rgba(255,255,255,.2)}
+.te .tl .im::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.12),transparent 22%);mix-blend-mode:screen}
+.te .tl::before{content:"";position:absolute;z-index:-1;left:4%;right:4%;top:4%;aspect-ratio:16/9;background:var(--im) center/cover;filter:blur(30px) saturate(1.3);opacity:.32;transition:opacity .6s;pointer-events:none}
+.te .tl:hover::before{opacity:.6}
+.te .tl img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;filter:none;transition:transform .8s}
+.te .tl:hover img,.te .tl:focus-visible img{transform:scale(1.035)}
+.te .tl .cap{background:transparent;color:#f2f2f2;padding:12px 2px 4px}.te .tl .cap span{color:#86868b}
+.te .tl .no{z-index:2;background:rgba(0,0,0,.5);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hs-track.tiles{gap:14px;padding:0}
+#se8 .tl img,#se8 .tl::before{aspect-ratio:4/3}
+.tc-i .bd.nw{background:#0071e3;color:#fff}
+.pill.dis,.lk.dis{opacity:.55;pointer-events:none}
+.tc.th .tc-i{aspect-ratio:4/3}
+.tc.ai .ph{padding:18px;color:#f5f5f7;font-size:17px;font-weight:600;line-height:1.35;letter-spacing:-.02em;text-align:left;word-break:keep-all}
+/* 미리 보기 창 */
+.pv{position:fixed;inset:0;z-index:80;display:grid;place-items:center}.pv[hidden]{display:none}
+.pv-bg{position:absolute;inset:0;background:rgba(0,0,0,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.pv-box{position:relative;width:min(1180px,94vw);height:min(860px,90vh);background:#fff;border-radius:18px;display:grid;grid-template-columns:minmax(0,1fr) 360px;grid-template-rows:minmax(0,1fr) auto auto;grid-template-areas:"img info" "img buy" "img nav";overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.3)}
+.pv-sc{display:contents}
+.pv-hd{position:absolute;right:14px;top:14px;z-index:3}.pv-grab{display:none}
+.pv-imgs{grid-area:img;overflow-y:auto;background:var(--g);padding:20px;display:flex;flex-direction:column;align-items:center;gap:12px;overscroll-behavior:contain}
+.pv-imgs img{width:100%;max-width:680px;border-radius:6px;background:#e8e8ed}
+.pv-imgs img.w{max-width:none}
+.pv-sl{display:flex;flex-direction:column;gap:12px;align-self:stretch}
+.pv-lb{align-self:stretch;max-width:680px;margin:6px auto 0;font-size:13px;color:var(--mu);display:flex;justify-content:space-between}.pv-cn{display:none}
+.pv-info{grid-area:info;word-break:keep-all;padding:30px 28px 10px;overflow-y:auto;display:flex;flex-direction:column;gap:10px}
+.pv-info .c{font-size:13px;color:#b64400;font-weight:600}
+.pv-info h3{font-size:26px;font-weight:600;line-height:1.2;letter-spacing:-.04em;padding-right:36px}
+.pv-info .u{font-size:15px;color:var(--mu)}
+.pv-info .m{font-size:13px;color:var(--mu)}
+.pv-info .d{font-size:14px;color:#424245}
+.pv-pr{font-size:24px;font-weight:600;margin-top:2px}
+.pv-buy{grid-area:buy;padding:6px 28px 12px}
+.pv-btns{display:flex;flex-direction:column;gap:8px}.pv-btns .pill{min-height:44px;font-size:15px}
+.pv-nav{grid-area:nav;padding:0 28px 26px;display:flex;flex-direction:column;gap:12px}.pv-nav div{display:flex;gap:8px}
+.pv-nav button{flex:1;min-height:40px;border:1px solid var(--ln);border-radius:999px;background:#fff;font-size:13px;cursor:pointer}
+.pv-x{position:absolute;z-index:3;right:14px;top:14px;width:34px;height:34px;border-radius:50%;border:0;background:#e8e8ed;font-size:15px;cursor:pointer}
+@media(max-width:760px){
+.pv{place-items:end stretch}
+.pv-box{width:100%;height:calc(100% - 24px);max-height:none;border-radius:20px 20px 0 0;display:flex;flex-direction:column;box-shadow:0 -10px 40px rgba(0,0,0,.25);will-change:transform}
+.pv-hd{position:relative;right:auto;top:auto;flex:none;height:40px;display:flex;align-items:center;justify-content:center;touch-action:none;cursor:grab}
+.pv-grab{display:block;width:40px;height:5px;border-radius:3px;background:#d2d2d7}
+.pv-hd .pv-x{position:absolute;right:12px;top:6px;width:32px;height:32px;font-size:13px}
+.pv-sc{display:block;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.pv-info{padding:0 20px 18px;overflow:visible;gap:6px}
+.pv-info h3{font-size:22px;padding-right:30px}
+.pv-pr{font-size:21px;order:5}.pv-info .d{order:6;margin-top:4px;font-size:14px;line-height:1.6}
+.pv-imgs{overflow:visible;padding:16px 0 0;gap:0;background:var(--g)}
+.pv-lb{max-width:none;padding:0 20px;margin:0 0 10px;font-size:13px}.pv-cn{display:inline;font-variant-numeric:tabular-nums;color:var(--k);font-weight:500}
+.pv-sl{flex-direction:row;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 18px;scroll-padding:0 20px;scrollbar-width:none;overscroll-behavior-x:contain}.pv-sl::-webkit-scrollbar{display:none}
+.pv-sl img.w{flex:0 0 86%;width:86%;scroll-snap-align:center;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+.pv-imgs>img{max-width:none;border-radius:0}
+.pv-nav{padding:18px 20px 22px}
+.pv-buy{flex:none;padding:10px 16px calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--ln);background:rgba(255,255,255,.96)}
+.pv-btns{flex-direction:row-reverse}.pv-btns .pill{flex:1;min-height:48px;padding:0 10px;font-size:15px}.pv-btns .pill.lt{flex:0 0 38%;font-size:14px}
+}
+body.lock{overflow:hidden}
+.mbar{position:fixed;z-index:60;left:12px;right:12px;bottom:12px;display:none;gap:8px;padding:8px;border-radius:18px;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:0 10px 30px rgba(0,0,0,.15);transform:translateY(160%);transition:transform .35s}
+.mbar .pill{flex:1;min-height:44px}
+.mbar.on{transform:none}.mbar.on.off{transform:translateY(160%)}
+@media(max-width:760px){.mbar{display:flex}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* 읽기 쉬운 글자: 한글은 자간을 거의 줄이지 않고 줄 간격을 넉넉히 */
+body{line-height:1.65;letter-spacing:-.005em;word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,.cd h3,.rl p,#guide h2,#rev h2,.pv-info h3{letter-spacing:-.025em}
+#hero h1{letter-spacing:-.03em;line-height:1.2}
+.cp.big p{letter-spacing:-.035em}
+.ln nav{gap:28px;font-size:14px}.ln nav .pill{min-height:32px;padding:0 14px;font-size:13px}
+.pill{font-size:15px;min-height:42px;padding:0 22px}
+.hp{line-height:1.7;font-size:clamp(18px,1.6vw,22px)}
+.te-t{font-size:clamp(18px,1.6vw,22px);line-height:1.7;font-weight:400;max-width:820px}
+.te-t b{font-weight:600;font-size:1.15em;display:inline-block;margin-bottom:6px}
+.cd p{font-size:17px;line-height:1.75}
+#shop .hd p,#rev .sub{font-size:17px;line-height:1.7}
+.chips button{font-size:15px;padding:9px 16px}.chips button sup{font-size:11px}
+.opt,.opt select{font-size:15px}
+.sh-q,.sh-note,.sh-q button{font-size:15px}
+.tc h3{font-size:17px;line-height:1.45;letter-spacing:-.01em}
+.tc-c{gap:10px}.tc-c p{font-size:14px;line-height:1.55;margin-top:4px}.tc-c em{font-size:16px}
+.tc-b{font-size:14px;gap:18px;margin-top:12px}
+.tc-i .bd{font-size:13px;padding:4px 10px}
+.tl .cap,.te .tl .cap{font-size:15px;line-height:1.5;padding-top:14px}
+.tl .no{font-size:14px}
+.svc h3 small{font-size:13px}
+.flow li{font-size:16px;line-height:1.65;padding:24px 22px 26px}.flow li::before{font-size:13px}
+.gl small{font-size:13px}.gl p{font-size:16px;line-height:1.7}
+.q small{font-size:14px}
+footer{font-size:13px;line-height:1.8}
+.nm2 small,.zm-cap small{font-size:15px;line-height:1.55}
+.sw i{font-size:14px}.lbl span em{font-size:13px}
+.cp.lo p,.cp.side p{font-size:clamp(16px,1.3vw,19px);line-height:1.7}
+.pv-info .c,.pv-info .m{font-size:14px}.pv-info .d{font-size:16px;line-height:1.75}
+.pv-lb{font-size:14px}.pv-nav button{font-size:14px}
+
+/* 장표 띠 */
+#mq{background:#000;color:#f5f5f7;padding:clamp(100px,11vw,160px) 0 clamp(90px,10vw,140px);overflow:hidden}
+#mq .hd{text-align:center;padding:0 22px}
+#mq h2{font-size:clamp(36px,4.6vw,68px);font-weight:600;letter-spacing:-.03em;line-height:1.15}
+#mq .hd p{margin:20px auto 0;max-width:34em;font-size:clamp(17px,1.5vw,21px);line-height:1.7;color:#a1a1a6;text-wrap:balance}
+.mq-w{margin-top:clamp(56px,6vw,90px);perspective:1600px}
+.mq-in{display:flex;flex-direction:column;gap:clamp(10px,1.1vw,16px);transform-origin:50% 0}
+.mq-r{display:flex;width:max-content;will-change:transform}
+.mq-r img{height:clamp(140px,17vw,324px);width:auto;display:block}
+.hp .w{transition:none}
+@media(prefers-reduced-motion:reduce){.mq-r{transform:none!important}}
+</style>
+</head>
+<body>
+<header class="ln"><div class="in1"><b>얌순이 PPT 연구소</b>
+  <nav aria-label="주요 메뉴"><a href="#shop">템플릿</a><a href="#season">시즌 행사</a><a href="#custom">맞춤 제작</a><a href="#guide">구매 안내</a><a class="pill" href="https://smartstore.naver.com/woojufactory" rel="nofollow">스마트스토어</a></nav></div></header>
+
+<main>
+<section id="hero">
+  <div class="ico" aria-hidden="true">얌</div>
+  <h1>내 내용만 바꾸면<br>끝나는 PPT 템플릿.</h1>
+  <div class="dv" aria-label="대표 템플릿 장표">
+    <div class="mbp"><div class="mbp-lid"><div class="mbp-scr"><div class="edt"><div class="edt-top"><i></i><i></i><i></i><b id="slAT">컨설팅 · 전략 제안서 PPT 템플릿.pptx</b><u></u><u></u><u></u></div><div class="edt-body"><div class="edt-rail" id="slAR"></div><div class="edt-main"><button class="sl" id="slA" type="button"></button></div></div></div></div></div><div class="mbp-base"></div></div>
+    <div class="ipd"><div class="ipd-f"><i class="pencil" aria-hidden="true"></i><div class="ipd-scr"><div class="edt"><div class="edt-top"><i></i><i></i><i></i><b id="slBT">연말 시상식 상장 PPT.pptx</b><u></u><u></u><u></u></div><div class="edt-body"><div class="edt-rail" id="slBR"></div><div class="edt-main"><button class="sl" id="slB" type="button"></button></div></div></div></div></div></div>
+  </div>
+  <p class="hp">시상식, 제안서, 포트폴리오까지. 예시 글과 숫자가 다 채워진 편집 가능한 PPTX 템플릿입니다. 3,000원부터, 무료 2종도 있습니다. 직접 채울 시간이 없다면 제안서 · 포트폴리오를 시안부터 맡길 수 있고, 급하면 당일 작업도 됩니다.</p>
+  <div class="hl"><a class="lk" href="#shop">템플릿 보기</a><a class="lk" href="#custom">맞춤 제작 알아보기</a></div>
+  <div class="hs"><form class="srch" id="srch" role="search"><input id="q" type="search" placeholder="예: 시상식, 포트폴리오" aria-label="템플릿 찾기" autocomplete="off"><button class="pill" type="submit">찾기</button></form>
+    <div class="pop" id="pop"><span>자주 찾는 말</span></div></div>
+</section>
+
+<section id="reel" class="dk" aria-label="장표 넘겨 보기">
+  <div class="stg" id="stg">
+    <div class="stg-in">
+      <canvas id="gl" aria-hidden="true"></canvas><div class="scrim" aria-hidden="true"></div>
+      <div class="cp big" data-r="-1,.10"><p>다 채워진 PPTX.</p><small>행사 · 제안서 · 사업계획서 · 포트폴리오 · 발표. 계속 늘어납니다.</small></div>
+      <div class="cp lo" data-r=".15,.29"><small>여러 슬라이드 보기</small><h3>모든 장이 예시로 채워져 있습니다.</h3><p>빈 칸 양식이 아닙니다. 가상의 회사와 사람으로 채운 완성본을 내 내용으로 바꿉니다.</p></div>
+      <div class="cp lo" data-r=".31,.485"><small>송년회 게임 PPT</small><h3>같은 장표, 색 3가지.</h3><div class="sw"><i style="--c:#16161a">나이트</i><i style="--c:#d9dade">실버</i><i style="--c:#c9d8ed">아이스</i></div></div>
+      <div class="cp side" data-r=".50,.625"><small>한 장을 겹으로 나누면</small><h3>배경, 그림,<br> 글자.</h3><p>세 가지가 모두 PowerPoint 개체로 따로 들어 있습니다. 고칠 것만 골라 손대면 됩니다.</p></div>
+      <div class="cp side" data-r=".625,.75"><small>내 내용 넣기</small><h3>글만 바꾸면<br> 내 장표.</h3><p>글상자 안의 글만 고쳐 쓰면 글꼴, 크기, 줄 간격, 배치는 그대로 남습니다.</p></div>
+      <div class="cp lo" data-r=".82,1.1"><small>송년회 게임 PPT</small><h3>41장, 3가지 색.</h3><p>오프닝부터 시상, 게임, 행운권 추첨, 마무리까지 41장 한 세트입니다.</p><p class="bt"><b>5,000원</b><a href="#" data-pv="yearend-chrome">장표 전체 보기 ›</a><a href="https://www.latpeed.com/products/XKxic" rel="nofollow">래피드에서 구매 ›</a></p></div>
+      <div class="lbl" aria-hidden="true"><span>배경<em>색 버전 3가지</em></span><span>그림<em>다른 그림으로 바꿔 끼우기</em></span><span>글자<em>글상자 그대로 고쳐 쓰기</em></span></div>
+      <div class="prog"><i id="prog"></i></div>
+      <figure class="nogl-f"><img src="g2/c-night.jpg" alt="송년회 게임 PPT 표지, 나이트" loading="lazy"><img src="g2/after.jpg" alt="글만 바꾼 같은 표지" loading="lazy"></figure>
+    </div>
+  </div>
+  <div class="nm2" id="nm2">
+    <div><b data-n="0" id="nmT">0<span>종</span></b><small>지금까지 만든<br>PPT 템플릿</small></div>
+    <div><b>3,000<span>원부터</span></b><small>무료 템플릿 2종<br>2027 달력, 크리스마스</small></div>
+    <div><b data-n="71">71<span>개</span></b><small>제작 의뢰 구매 후기<br>만족 100%</small></div>
+    <div><b data-n="4">4<span>곳</span></b><small>스마트스토어 · 래피드<br>크몽 · 재능넷</small></div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="in2">
+    
+    <article class="cd"><h3>예시가 다 채워진 장표로 시작하기.</h3>
+      <p>표지, 목차, 본문, 마무리까지 한 벌로 들어 있습니다. 공공 정보화사업 제안서는 132장, 연말 시상식은 70장처럼 필요한 장을 골라 쓰고, 나머지는 지우면 됩니다.</p>
+      <a class="lk" href="#" data-pv="itpublic132">공공 정보화사업 제안서 미리 보기</a>
+      <div class="vis crop"><div class="ipd"><div class="ipd-f"><div class="ipd-scr"><div class="ui"><div class="ui-h"><span>장표 고르기</span><b>공공 정보화사업 제안서 PPT</b><span>132장</span></div>
+        <p class="ui-t">슬라이드</p><div class="ui-r" id="uiR"></div></div></div></div></div></div></article>
+    <article class="cd"><h3>결제하면 바로 받아서 고치기.</h3>
+      <p>스마트스토어나 래피드에서 평소처럼 결제하고, 판매처에서 파일을 바로 받습니다. 기다릴 필요가 없습니다. PowerPoint 에서 열어 예시 글과 숫자만 내 내용으로 바꾸면 됩니다.</p>
+      <a class="lk" href="#guide">구매 안내 보기</a>
+      <div class="vis"><div class="mbp"><div class="mbp-lid"><div class="mbp-scr"><div class="show"><button class="sl" id="slC" type="button"></button></div></div></div><div class="mbp-base"></div></div><div class="bar"><span id="slCn">금융 차세대 제안서 PPT</span><i><b id="slCb"></b></i><span id="slCc">1 / 9</span></div></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="mq" class="dk" aria-label="최근에 만든 장표">
+  <div class="hd"><h2>요즘 만든 장표.</h2><p>제안서, 사업계획서, 보고서, 포트폴리오. 최근에 만든 템플릿에서 그대로 꺼낸 장표입니다.</p></div>
+  <div class="mq-w" aria-hidden="true"><div class="mq-in">
+    <div class="mq-r"><img src="m/row0.webp" alt=""><img src="m/row0.webp" alt=""></div>
+    <div class="mq-r rv"><img src="m/row1.webp" alt=""><img src="m/row1.webp" alt=""></div>
+    <div class="mq-r"><img src="m/row2.webp" alt=""><img src="m/row2.webp" alt=""></div>
+  </div></div>
+</section>
+
+<section id="shop">
+  <div class="in2">
+    <div class="hd"><h2>PPT 템플릿 <span id="shCount"></span>종</h2><p>분류를 고르거나 찾아보세요. 썸네일을 누르면 장표를 크게 넘겨 볼 수 있습니다.</p>
+      <form class="srch" id="srch2" role="search"><input id="q2" type="search" placeholder="상품 찾기" aria-label="상품 찾기" autocomplete="off"><button class="pill" type="submit">찾기</button></form></div>
+    <div class="bar2"><div class="chips" id="shCats" role="tablist"></div>
+      <div class="opt"><label><input type="checkbox" id="shFree"> 무료만</label><select id="shSort" aria-label="정렬"><option value="o">추천 순</option><option value="lo">낮은 가격 순</option><option value="hi">높은 가격 순</option></select></div></div>
+    <p class="sh-q" id="shQ" hidden></p>
+    <p class="sh-note" id="shNote" hidden></p>
+    <div class="grid" id="shGrid"></div>
+    <div class="more"><button class="pill" id="shMore" type="button"></button></div>
+  </div>
+</section>
+
+<section id="season" class="te">
+  <p class="te-t"><b>시즌 행사 템플릿.</b><br>시무식, 종무식, 시상식, 송년회, 크리스마스 파티처럼 해마다 돌아오는 행사에 쓰는 템플릿입니다. 타일을 누르면 장표를 넘겨 볼 수 있습니다.</p>
+  <div class="tiles" id="se8"></div>
+  <div class="use" id="use"></div>
+</section>
+
+<section id="custom" class="te">
+  <p class="te-t"><b>맞는 템플릿이 없거나 직접 채울 시간이 없다면, 맡겨 주세요.</b><br>원고가 정리되지 않았어도 괜찮습니다. 메모 · 기존 문서 · 이력만 보내 주시면 목차와 장마다 할 말을 먼저 정리해 드리고, 바로 시안으로 넘어갑니다. 마감이 급하면 당일 작업도 가능합니다.</p>
+  <div class="hs-wrap" id="hsW"><div class="hs-track tiles w8" id="hsT">
+    <div class="tl"><img src="show/bold-01.jpg" alt="제안서 작업 예시 1" loading="lazy"><span class="no">제안서</span></div>
+    <div class="tl"><img src="show/ir-01.jpg" alt="제안서 작업 예시 2" loading="lazy"><span class="no">제안서</span></div>
+    <div class="tl"><img src="show/dg-40.jpg" alt="제안서 작업 예시 3" loading="lazy"><span class="no">제안서</span></div>
+    <div class="tl"><img src="show/re-05.jpg" alt="제안서 작업 예시 4" loading="lazy"><span class="no">제안서</span></div>
+    <div class="tl"><img src="show/pf-l-korea-01.jpg" alt="포트폴리오 작업 예시 1" loading="lazy"><span class="no">포트폴리오</span></div>
+    <div class="tl"><img src="show/pf-d-ux-01.jpg" alt="포트폴리오 작업 예시 2" loading="lazy"><span class="no">포트폴리오</span></div>
+    <div class="tl"><img src="show/pf-a-warm-01.jpg" alt="포트폴리오 작업 예시 3" loading="lazy"><span class="no">포트폴리오</span></div>
+    <div class="tl"><img src="show/pf-e-dark-01.jpg" alt="포트폴리오 작업 예시 4" loading="lazy"><span class="no">포트폴리오</span></div>
+  </div></div>
+  <div class="svc">
+    <div><h3>제안서 · 사업계획서 <small>당일 작업 가능</small></h3><p class="q1">평가받는 자료, 구조안부터 시안까지 빠르게.</p>
+      <ul><li>입찰 · IT 제안서, 사업계획서 · IR, 정부지원사업 발표</li><li>디자인 전에 목차와 장별 핵심 문장을 먼저 확인</li><li>분위기가 다른 시안 2종 중에서 고르기</li></ul>
+      <div class="bt"><a class="pill" href="https://kmong.com/gig/783149" rel="nofollow">제안서 의뢰하기</a><a class="pill lt" href="#shop" data-goc="proposal">제안서 템플릿 보기</a></div></div>
+    <div><h3>포트폴리오 <small>당일 작업 가능</small></h3><p class="q1">흩어진 경험을, 뽑히는 한 권으로 빠르게.</p>
+      <ul><li>취업 · 이직 포트폴리오, 직무별 디자인</li><li>프로젝트 고르기 · 순서 · 장별 흐름까지 함께 정리</li><li>질문지에 답만 하면 원고 작성부터 시작</li></ul>
+      <div class="bt"><a class="pill" href="https://kmong.com/gig/872359" rel="nofollow">포트폴리오 의뢰하기</a><a class="pill lt" href="#shop" data-goc="career">포트폴리오 템플릿 보기</a></div></div>
+  </div>
+  <ol class="flow"><li><b>문의</b>용도 · 장 수 · 마감일 · 지금 있는 자료</li><li><b>구조안</b>목차와 장마다 핵심 문장 먼저</li><li><b>시안</b>앞쪽 몇 장을 2종으로 빠르게</li><li><b>완성 · 수정</b>고른 시안으로 전체 · PPTX + PDF</li></ol>
+  <p class="faq"><a href="https://ysoon4819-dot.github.io/custom/">진행 방식 · 자주 묻는 질문 자세히 ›</a></p>
+</section>
+
+<section id="guide">
+  <div class="in1"><h2>구매 안내.</h2>
+    <div class="gl">
+      <div><small>판매처</small><b>네 곳에서 팔고 있습니다.</b><p><a href="https://smartstore.naver.com/woojufactory" rel="nofollow">네이버 스마트스토어</a> · <a href="https://www.latpeed.com/stores/xe7Xb" rel="nofollow">래피드</a> · <a href="https://kmong.com/gig/783149" rel="nofollow">크몽</a> · 재능넷</p></div>
+      <div><small>무료</small><b>무료 템플릿 2종.</b><p>2027 달력과 크리스마스 템플릿은 래피드에서 무료로 받을 수 있습니다. <a href="#shop" data-free="1">무료 템플릿 보기</a></p></div>
+      <div><small>파일</small><b>편집 가능한 PPTX.</b><p>PowerPoint 에서 열어 글, 숫자, 사진을 바꿉니다. 장마다 예시가 들어 있어 무엇을 쓰면 되는지 보입니다.</p></div>
+      <div><small>AI 슬라이드 스킬</small><b>템플릿이 아닌 상품도 있습니다.</b><p>Claude · Codex 에 설치해 자료를 주면 슬라이드를 만들어 주는 스킬과 사용법 전자책입니다. <a href="#shop" data-goc="ai-skill">AI 슬라이드 스킬 보기</a></p></div>
+      <div><small>맞춤 제작</small><b>문의, 구조안, 시안, 완성 순서로 진행합니다.</b><p>시안은 2종으로 받고, 완성본은 PPTX 와 PDF 로 드립니다. <a href="https://ysoon4819-dot.github.io/custom/">자주 묻는 질문</a></p></div>
+      <div><small>문의</small><b>궁금한 것은 먼저 물어보세요.</b><p><a href="https://litt.ly/yamsoon" rel="nofollow">문의하기</a></p></div>
+    </div></div>
+</section>
+
+<section id="rev">
+  <div class="in2"><h2>맡겨 본 분들 이야기.</h2>
+    <p class="sub">제작 의뢰 구매 후기 71개, 만족 100%. 재능넷 구매 후기 (2015-08 ~ 2019-11)에서 문장을 옮겼고, 이름 일부는 가렸습니다. 템플릿 구매 후기가 아닙니다.</p>
+    <div class="qg" id="qg"></div></div>
+</section>
+
+<section id="end">
+  <div class="in1"><h2>PPT 가 급하면,<br>시안부터 받아 보세요.</h2>
+    <p>맞는 템플릿이 있으면 사서 바로 고치고, 없으면 맡기세요.</p>
+    <div class="ed">
+      <article class="cd"><h3>템플릿을 사서 바로 고치기.</h3><p>3,000원부터, 무료 2종. 예시가 다 채워진 PPTX 를 받아 내 내용만 바꿉니다.</p>
+        <form class="srch" id="srch3" role="search"><input id="q3" type="search" placeholder="예: 시상식, 포트폴리오" aria-label="템플릿 찾기" autocomplete="off"><button class="pill" type="submit">찾기</button></form>
+        <div class="bt"><a class="pill lt" href="https://smartstore.naver.com/woojufactory" rel="nofollow">스마트스토어</a><a class="pill lt" href="https://www.latpeed.com/stores/xe7Xb" rel="nofollow">래피드</a></div></article>
+      <article class="cd"><h3>제안서 · 포트폴리오 맡기기.</h3><p>메모나 기존 문서만 있어도 목차와 장마다 할 말을 먼저 정리해 드리고, 급하면 당일 작업도 가능합니다. 완성본은 PPTX 와 PDF 로 드립니다.</p>
+        <div class="bt"><a class="pill" href="https://kmong.com/gig/783149" rel="nofollow">제안서 의뢰</a><a class="pill lt" href="https://kmong.com/gig/872359" rel="nofollow">포트폴리오 의뢰</a><a class="pill lt" href="https://litt.ly/yamsoon" rel="nofollow">문의하기</a></div></article>
+    </div>
+  </div>
+  <footer><div class="in1">
+    <div class="fc"><div><b>얌순이 PPT 연구소</b>PowerPoint 템플릿과<br>제안서 · 포트폴리오 제작</div><div><b>템플릿</b><span id="fCats"></span></div>
+      <div><b>의뢰</b><a href="#custom">제작 의뢰 안내</a><a href="https://kmong.com/gig/783149" rel="nofollow">크몽 · PPT 제작</a><a href="https://kmong.com/gig/872359" rel="nofollow">크몽 · 포트폴리오 제작</a><a href="https://litt.ly/yamsoon" rel="nofollow">문의하기</a></div>
+      <div><b>판매처</b><a href="https://smartstore.naver.com/woojufactory" rel="nofollow">네이버 스마트스토어</a><a href="https://www.latpeed.com/stores/xe7Xb" rel="nofollow">래피드</a><a href="https://kmong.com" rel="nofollow">크몽</a></div></div>
+    <p class="note">리디자인 시안입니다. 상품 이름을 누르면 지금 사이트의 상세 페이지로, 구매 버튼은 판매처로 연결됩니다.</p></div></footer>
+</section>
+</main>
+
+<div class="pv" id="pv" hidden role="dialog" aria-modal="true" aria-labelledby="pvT">
+  <div class="pv-bg" data-x></div>
+  <div class="pv-box">
+    <div class="pv-hd" id="pvH"><i class="pv-grab" aria-hidden="true"></i><button class="pv-x" data-x aria-label="닫기" type="button">✕</button></div>
+    <div class="pv-sc" id="pvS" data-lenis-prevent>
+      <div class="pv-info"><p class="c" id="pvC"></p><h3 id="pvT"></h3><p class="u" id="pvU"></p><p class="m" id="pvM"></p><b class="pv-pr" id="pvP"></b><p class="d" id="pvD"></p></div>
+      <div class="pv-imgs" id="pvI" data-lenis-prevent tabindex="0" aria-label="미리 보기 이미지"></div>
+      <div class="pv-nav"><a class="lk" id="pvL" href="#">상세 페이지 전체 보기</a><div><button id="pvPrev" type="button">← 이전 상품</button><button id="pvNext" type="button">다음 상품 →</button></div></div>
+    </div>
+    <div class="pv-buy"><div class="pv-btns" id="pvA"></div></div>
+  </div>
+</div>
+<div class="mbar" id="mbar"><a class="pill" href="#shop">템플릿 보기</a><a class="pill lt" href="#custom">맞춤 제작</a></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+{
+const Q=[["급한 부탁이었는데도 친절하게 다 해주셨어요. 또 이용할게요","박** 님"],["시간이 촉박했는데 빨리 해주시고 내용도 잘 정리가 되었네요.","최** 님"],["빠른 시간 안에 마무리해주셔서 감사합니다. 다음에 또 의뢰할게요","푸** 님"],["너무 이쁘게 잘 만들어 주셔서 감사드립니다. 아주 큰 도움이 될 것 같습니다","덴** 님"],["사소한 것 하나하나도 꼼꼼히 보시고, 여러 번 작업하는데도 잘 챙겨주십니다","안** 님"],["정말 친절하시고, 꼼꼼하게 잘해주셨습니다","나** 님"]]
+;
+const PR=[{"s":"newyear","c":"season","t":"신년 시무식 PPT 템플릿","u":"2027 신년사 워크숍 레크 100장","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243025","lp":"https://www.latpeed.com/products/nF4-i","k":"","inc":[],"o":0,"n":100,"col":0,"r":"16:9","pv":5,"d":"시무식 · 신년사부터 새해 비전, 팀 워크숍, 레크 퀴즈와 점수판, 마무리 인사까지 담은 편집 가능한 PPT 템플릿입니다. 파트마다 간지와 진행 표시가 있어 행사 순서대로 넘기면 됩니다."},{"s":"calendar2027","c":"season","t":"2027 달력 PPT 무료","u":"공휴일 · 대체공휴일 표시, 편집 가능 15장","pr":0,"nv":"","lp":"https://www.latpeed.com/products/vynkV","k":"","inc":[],"o":1,"n":15,"col":0,"r":"16:9","pv":3,"d":"공휴일과 대체공휴일이 표시된 2027 달력 PPT 템플릿을 무료로 나눕니다. 연간 달력 1장, 월간 달력 12장. 날짜 숫자까지 PowerPoint 에서 바로 고칠 수 있어요."},{"s":"yearend","c":"season","t":"종무식 PPT 템플릿 20장","u":"연말 시상식 송년회 3색 세트","pr":3000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243026","lp":"https://www.latpeed.com/products/MKcuo","k":"","inc":[],"o":2,"n":20,"col":0,"r":"16:9","pv":5,"d":"한 해 돌아보기부터 시상, 송년 만찬 안내까지. 종무식 하루를 20장에 담은 PPT 템플릿입니다. 글자, 도형, 사진, 아이콘이 하나하나 따로 고쳐집니다."},{"s":"yearend-award","c":"season","t":"연말 시상식 상장 PPT","u":"송년회 종무식 70장 금박 3색","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13940028023","lp":"https://www.latpeed.com/products/SGt-3","k":"award","inc":["PPT 슬라이드 70장","편집 가능한 PPTX 3개(블랙골드 · 와인골드 · 그린골드, 16","상장 · 감사패 · 공로패 슬라이드와 바로 쓰는 문구 예시 6가지"],"o":3,"n":70,"col":0,"r":"16:9","pv":5,"d":"행사 순서대로 슬라이드 70장이 들어 있습니다. 진행자가 무대 화면에 띄워 놓고 순서대로 넘기면 됩니다. 바탕은 무대 조명 · 커튼 · 연회장 · 샴페인 타워 · 불꽃 같은 시상식 장면이고, 제목과 큰 숫자는 금박 질감 글자입니다. 이름과 숫자만 바꾸면 우리 회사 행사가 됩니다."},{"s":"yearend-chrome","c":"season","t":"송년회 게임 PPT 41장","u":"행운권 추첨 시상 실버 크롬 3색","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13920203532","lp":"https://www.latpeed.com/products/XKxic","k":"","inc":[],"o":4,"n":41,"col":3,"r":"16:9","pv":5,"d":"오프닝부터 시상, 게임, 행운권 추첨, 마무리까지 41장 한 세트입니다. 오프닝 1–4 표지 · 오늘의 진행 순서 · 대표 인사 · 건배사"},{"s":"xmasparty124","c":"season","t":"크리스마스 연말 시상식 PPT","u":"송년회 마니또 경품 추첨 124장","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13920147966","lp":"https://www.latpeed.com/products/DQZOE","k":"xmas","inc":["PPT 슬라이드 124장","편집 가능한 PPTX 1개(16","AI 편집용 HTML"],"o":5,"n":124,"col":0,"r":"16:9","pv":5,"d":"송년회 순서대로 슬라이드 124장이 들어 있습니다. 진행자가 무대 화면에 띄워 놓고 순서대로 넘기면 됩니다. 바탕은 손그림 느낌의 겨울밤 · 가랜드 · 무대 그림 47가지이고, 이름과 숫자만 바꾸면 우리 회사 행사가 됩니다."},{"s":"christmas50","c":"season","t":"크리스마스 파티 PPT 50장","u":"게임 마니또 시상 3가지 색","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13920220320","lp":"https://www.latpeed.com/products/VmFvm","k":"","inc":[],"o":6,"n":50,"col":3,"r":"16:9","pv":5,"d":"크리스마스 파티 PPT 템플릿 50장 오프닝부터 게임 · 마니또 · 시상까지, 파티 순서대로 이어지는 슬라이드입니다. 글 · 색 면 · 장식이 하나하나 따로 고쳐집니다."},{"s":"christmas","c":"season","t":"크리스마스 PPT 템플릿","u":"무료 16장 마니또 송년회","pr":0,"nv":"","lp":"https://www.latpeed.com/products/Dfao4","k":"","inc":[],"o":7,"n":16,"col":0,"r":"16:9","pv":5,"d":"인사부터 마니또, 디너 메뉴, 행운권 추첨까지. 크리스마스 파티 하루를 16장에 담은 PPT 템플릿을 무료로 나눕니다. 글자, 도형, 장식이 하나하나 따로 고쳐집니다."},{"s":"portfolio500","c":"career","t":"포트폴리오 PPT 양식 500장","u":"직무 10종 스킨 · 사진 320장 포함","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243027","lp":"https://www.latpeed.com/products/wmeiv","k":"","inc":[],"o":8,"n":500,"col":0,"r":"16:9","pv":5,"d":"내 직무에 맞는 포트폴리오를 500장 중에서 고르세요. 브랜드 디자이너부터 건축가, 영상 감독, 서비스 기획자까지. 직무마다 분위기가 다른 스킨 10종, 스킨마다 50장인 포트폴리오 PPT 템플릿입니다."},{"s":"pm164","c":"career","t":"기획자 PM 포트폴리오 PPT","u":"경력·강점·케이스 스터디 164장","pr":10000,"nv":"","lp":"https://www.latpeed.com/products/7mRK2","k":"","inc":[],"o":9,"n":164,"col":0,"r":"16:9","pv":5,"d":"기획자 · PM 포트폴리오 PPT 템플릿 164장 경력 · 강점 · 케이스 스터디까지 예시 내용이 들어 있는 기획자 · PM 포트폴리오 템플릿입니다."},{"s":"pm-bundle","c":"career","t":"포트폴리오 준비 세트 PPT","u":"템플릿 164장 + 전자책 68쪽","pr":20000,"nv":"","lp":"https://www.latpeed.com/products/u8ghg","k":"","inc":[],"o":10,"n":164,"col":0,"r":"16:9","pv":5,"d":"기획자 · PM 포트폴리오 템플릿 164장 + 포트폴리오 전자책 전자책 「뽑히는 포트폴리오」로 경험을 정리하고, 기획자 · PM 포트폴리오 템플릿 164장에 옮겨 채우는 묶음입니다."},{"s":"ebook-pf","c":"career","t":"포트폴리오 작성법 전자책","u":"직무 상관없이 쓰는 68쪽 가이드","pr":15000,"nv":"","lp":"https://www.latpeed.com/products/xL3Le","k":"","inc":[],"o":11,"n":0,"col":0,"r":"","pv":5,"d":"뽑히는 포트폴리오 — 포트폴리오 전자책 68쪽 흩어진 경험을 면접관이 읽는 순서로 정리하는 법을 다룬 전자책입니다. 직무 상관없이 쓰는 범용판입니다."},{"s":"marketer-pf","c":"career","t":"마케터 포트폴리오 PPT 템플릿","u":"AI 활용 사례 · 캠페인 성과 정리","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13933772113","lp":"https://www.latpeed.com/products/hKRcq","k":"","inc":["PPT 슬라이드 137장","편집 가능한 PPTX 1개(16","작성 가이드 PDF 1부"],"o":12,"n":137,"col":0,"r":"16:9 · A4","pv":5,"d":"요즘 마케터 채용 공고는 데이터로 성과를 판단하는 역량과 함께 AI 활용 경험을 묻습니다. 이 템플릿은 「어떤 업무에 어떤 AI 를 쓰고, 시간과 성과가 얼마나 달라졌고, 결과를 어떻게 검증했는가」를 소개 바로 뒤 세 파트로 보여 주고, 캠페인 · 소재 실험 · 퍼널 · CRM 같은 프로젝트마다 「문제 "},{"s":"influencer-pf","c":"career","t":"인플루언서 포트폴리오 PPT","u":"디자인 11종 · 섭외부터 성과까지","pr":20000,"nv":"https://smartstore.naver.com/woojufactory/products/13941827100","lp":"https://www.latpeed.com/products/j3Bj5","k":"influ","inc":["PPT 슬라이드 165장","편집 가능한 PPTX 1개(16","먼저 읽어 주세요 PDF 4쪽"],"o":13,"n":165,"col":0,"r":"16:9","pv":5,"d":"인플루언서 캠페인을 맡아 온 마케터는 후보를 어떤 기준으로 고르고, 어떻게 섭외하고, 콘텐츠가 어떻게 나갔고, 매출이 얼마였는지를 보여 줘야 합니다. 이 템플릿은 대표 프로젝트 하나를 「목표 · 선정 기준 → 인플루언서 후보 · 섭외 → 브리프 · 일정 → 콘텐츠 화면 → 성과 · 공구 매출」 순서로 보"},{"s":"bid102","c":"proposal","t":"공공 입찰 제안서 PPT","u":"제안발표 · 블라인드판 · A4가로 102장","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243022","lp":"https://www.latpeed.com/products/U6Ylz","k":"bid102","inc":["PPT 슬라이드 102장 × 4가지 색(남색 · 청록 · 짙은 녹색 · 보라)","편집 가능한 PPTX 4가지 색","AI 편집용 HTML"],"o":14,"n":102,"col":4,"r":"16:9 · A4","pv":5,"d":"공공 기술 제안(36장, AI 민원 상담 챗봇 구축 사업, 발표 15분), 민간 경쟁 PT(24장, 생활용품 출시 캠페인, 발표 28분 30초), 행사 대행 제안(24장, 지역 축제 행사 대행, 발표 20분)을 파트로 나누고, 어느 발표에나 끼워 쓰는 공통 · 부록 18장을 더해 102장입니다. 내 발표"},{"s":"bizplan120","c":"proposal","t":"민간 도입 제안서 PPT","u":"사업계획서 · 입찰 제안서까지 120장","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13933530419","lp":"https://www.latpeed.com/products/72K8Q","k":"","inc":[],"o":15,"n":120,"col":4,"r":"16:9 · A4","pv":5,"d":"사업계획서 · 입찰 · 제안서 PPT 템플릿 120장 투자용 사업계획서, 공공 입찰 기술 제안서, 민간 도입 제안서 세 가지 문서와 공통 도해 · 표를 한 세트로 묶은 템플릿입니다."},{"s":"itpublic132","c":"proposal","t":"공공 정보화사업 제안서 PPT","u":"시스템 구축 · 클라우드 전환 132장","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13916422909","lp":"https://www.latpeed.com/products/7G7iw","k":"","inc":["PPT 슬라이드 132장","편집 가능한 PPTX 1개(16","AI 편집용 HTML"],"o":16,"n":132,"col":0,"r":"16:9","pv":5,"d":"시스템 구축 · 클라우드 전환 · 고도화 사업에서 필요한 슬라이드를 파트 26개로 나눴습니다. 제안 · 설득 파트 12개(60장)와 수행 · 보고 파트 14개(43장)이고, 파트마다 같은 내용을 레이아웃 3 ~ 5가지로 보여 줍니다. 발표에 맞는 파트를 고르고, 파트마다 마음에 드는 슬라이드를 골라 쓰시"},{"s":"itfinance128","c":"proposal","t":"금융 차세대 제안서 PPT","u":"시스템 구성도 · 투자효과 128장","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13924069099","lp":"https://www.latpeed.com/products/wZdzp","k":"itfin","inc":["PPT 슬라이드 128장(표지 1, 목차 1, 간지 22, 본문 104), 16","편집 가능한 PPTX 1개","AI 편집용 HTML"],"o":17,"n":128,"col":0,"r":"16:9","pv":5,"d":"예시는 가상 사업 「누리금융 차세대 여신 시스템 구축」 하나이고, 슬라이드는 제안용 40장(시장 · 규제 환경, 현황 진단, 경쟁 · 유사 사례, 차별화 전략, 수행사 역량, 수행 역량 · 방법론, 품질 · 위험 · 보안 관리, 기대 효과 · 투자 효과)과 보고용 64장(사업 개요, 진척 대시보드, 일정"},{"s":"itprivate128","c":"proposal","t":"플랫폼 구축 제안서 PPT","u":"시장분석부터 수행역량까지 128장","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13931312615","lp":"https://www.latpeed.com/products/jr4ir","k":"","inc":[],"o":18,"n":128,"col":0,"r":"16:9","pv":5,"d":"민간 기업의 IT 시스템 구축 · 플랫폼 재구축 사업을 제안하고 보고하는 16:9 슬라이드 128장입니다. 흰 지면에 검정 선과 주황 강조색 하나, 표지와 간지는 차콜 지면에 3D 그림입니다. 예시는 가상의 온라인 쇼핑몰 「모아마켓」이 주문 · 결제 · 물류 시스템을 서비스 12개로 나누는 사업입니다."},{"s":"mkt-launch104","c":"proposal","t":"신제품 출시 마케팅 제안서 PPT","u":"시장조사부터 수행체계까지 104장","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13931312616","lp":"https://www.latpeed.com/products/GSyhh","k":"","inc":[],"o":19,"n":104,"col":0,"r":"16:9","pv":5,"d":"광고주에게 신제품 출시 캠페인을 제안할 때 필요한 슬라이드가 제안서 순서대로 들어 있습니다. 슬라이드마다 제목이 결론 문장이고, 그 아래 근거 숫자 · 차트 · 사진과 출처 표기가 있습니다."},{"s":"mkt-ad105","c":"proposal","t":"광고 캠페인 제안서 PPT","u":"콘셉트부터 미디어플랜까지 105장","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13933530420","lp":"https://www.latpeed.com/products/oCVPo","k":"mktad","inc":[],"o":20,"n":105,"col":0,"r":"16:9","pv":5,"d":"광고 대행사가 브랜드에 통합 캠페인을 제안할 때 쓰는 16:9 슬라이드 125장(본문 105장)입니다. 앞에서 시장 · 경쟁사 · 자사를 진단하고, 가운데에서 콘셉트 · 키 비주얼 · 영상 · 오프라인 · 바이럴 · 미디어 계획을 보여 주고, 뒤에서 일정 · 예산 · 기대 효과와 회사 소개 · 실적 · "},{"s":"mkt-beauty120","c":"proposal","t":"SNS 마케팅 제안서 PPT","u":"뷰티 브랜드 운영대행 제안 120장","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13936195141","lp":"https://www.latpeed.com/products/KEy9b","k":"","inc":[],"o":21,"n":120,"col":0,"r":"16:9","pv":5,"d":"SNS 운영 대행 · 마케팅 제안서에 쓰는 16:9 슬라이드 120장입니다. 분홍 · 라임 · 검정 단색 면 위에 결론 한 문장 제목과 큰 숫자가 있고, 휴대폰 화면 · 게시물 · 제품 사진이 색 면 경계를 넘는 레이아웃입니다."},{"s":"mkt-fintech121","c":"proposal","t":"퍼포먼스 마케팅 제안서 PPT","u":"핀테크 앱 퍼널분석 · 매체믹스 121장","pr":15000,"nv":"https://smartstore.naver.com/woojufactory/products/13939426415","lp":"https://www.latpeed.com/products/N2_hs","k":"","inc":[],"o":22,"n":121,"col":0,"r":"16:9","pv":5,"d":"퍼포먼스 광고 대행사가 핀테크 앱에 내는 마케팅 제안서에 쓰는 슬라이드 121장입니다. 예시는 가상 대행사 「전환랩」이 가상 소액 투자 앱 「핀다움」에 내는 2027 상반기 퍼포먼스 마케팅 제안서이고, 슬라이드마다 결론 문장 · 근거 숫자 · 출처 줄이 있습니다."},{"s":"govtask139","c":"proposal","t":"정부과제 중간보고 PPT","u":"중간점검 · 단계평가 · 연차평가 139장","pr":15000,"nv":"","lp":"https://www.latpeed.com/products/rxgdr","k":"","inc":["PPT 슬라이드 139장","편집 가능한 PPTX 1개(16","AI 편집용 HTML"],"o":23,"n":139,"col":0,"r":"16:9","pv":5,"d":"중간점검 · 단계평가 · 연차평가 때 평가위원 앞에서 「지금까지 얼마나 했고, 끝까지 할 수 있는가」를 보이는 슬라이드를 파트 14개로 나눴습니다. 파트마다 같은 내용을 레이아웃 8가지로 보여 주므로, 파트마다 마음에 드는 한 장을 골라 쓰면 14장 안팎의 중간보고 자료가 됩니다."},{"s":"bold100","c":"proposal","t":"사업계획서 PPT 템플릿","u":"투자자 질문 순서대로 100장 · 12버전","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243019","lp":"https://www.latpeed.com/products/-MlNe","k":"","inc":[],"o":24,"n":100,"col":0,"r":"16:9","pv":5,"d":"투자자가 묻는 순서 그대로 짜인 사업계획서 PPT 템플릿 100장입니다. 문제 정의부터 시장 · 경쟁 · 비즈니스 모델 · 재무 · 투자 요청까지, 장 순서를 따라 내용만 채우면 사업계획서 한 벌이 완성됩니다."},{"s":"deepgreen","c":"proposal","t":"투자 IR 피치덱 PPT","u":"이사회 보고 · ESG 발표까지 100장 8버전","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243028","lp":"https://www.latpeed.com/products/gZxgp","k":"","inc":[],"o":25,"n":100,"col":0,"r":"16:9","pv":5,"d":"숲처럼 깊은 녹색, 발표 100장. 사업계획, IR, 이사회 보고, ESG · 기후 관련 발표까지. 짙은 녹색 바탕에 숫자가 또렷하게 서는 PPT 템플릿 100장입니다."},{"s":"allinone500","c":"proposal","t":"비즈니스 PPT 템플릿","u":"사업계획서 · 기획서 · 제안서 500장 23파트","pr":29000,"nv":"https://smartstore.naver.com/woojufactory/products/13924080286","lp":"https://www.latpeed.com/products/7DAuE","k":"","inc":[],"o":26,"n":500,"col":4,"r":"16:9","pv":5,"d":"사업계획서 · 기획서 · 제안서에 쓰는 슬라이드 500장을 문서 목차 순서로 묶은 템플릿입니다. 표지 1–20 · 목차 21–35 · 간지 36–50 · 요약 51–65 회사 소개 66–90 · 배경 · 문제 정의 91–110 · 시장 분석 111–135 · 고객 분석 136–150 전략 프레임워크 15"},{"s":"modern100","c":"presentation","t":"깔끔한 PPT 템플릿","u":"사업계획 · IR · 보고서 라이트 다크 8버전 100장","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243030","lp":"https://www.latpeed.com/products/r1OTg","k":"clean","inc":[],"o":27,"n":100,"col":0,"r":"16:9","pv":5,"d":"어떤 발표든 100장 안에 다 있습니다. 사업계획, IR, 보고서, 제안서, 포트폴리오까지. 표지부터 차트 · 다이어그램 · 팀 소개까지 갖춘 모던 PPT 템플릿 100장입니다."},{"s":"statement100","c":"presentation","t":"성과 보고 PPT 템플릿","u":"숫자 먼저 보이는 다크 100장","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243029","lp":"https://www.latpeed.com/products/HCSKt","k":"","inc":[],"o":28,"n":100,"col":0,"r":"16:9","pv":5,"d":"한 장에 한 문장, 결론을 보여주는 그래프 하나. 청중이 3초 안에 알아보도록 짠 다크 발표 PPT 템플릿 100장입니다. 큰 글씨 · 한눈에 읽히는 그래프 · 3D 배경 아트로 성과 보고부터 신사업 제안까지 발표 흐름 그대로 이어집니다."},{"s":"dark3","c":"presentation","t":"다크 PPT 템플릿 3종","u":"제품리뷰 · 기획보고 · 비전발표 48장","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243031","lp":"https://www.latpeed.com/products/iwmsm","k":"","inc":[],"o":29,"n":48,"col":0,"r":"16:9","pv":5,"d":"어두운 화면에서 더 선명한 발표 자료. 제품 리뷰, 기획 보고, 비전 발표까지 분위기가 다른 다크 템플릿 세 가지를 한 번에 드립니다. 글자, 도형, 아이콘, 차트, 표까지 하나하나 따로 고칠 수 있습니다."},{"s":"page","c":"presentation","t":"IR 데모데이 PPT 템플릿","u":"Glow Dark 빛 색 3종","pr":5000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243018","lp":"https://www.latpeed.com/products/-FRA3","k":"","inc":[],"o":30,"n":0,"col":0,"r":"16:9","pv":5,"d":"어두운 화면에서 빛나는 발표 자료. 검은 바탕에 빛 하나. 제품 소개, 투자 설명, 사내 발표를 한 번에 고급스럽게 바꾸는 다크 PPT 템플릿 12장입니다. 빛 색 3종(블루 · 보라 · 청록)으로 드립니다."},{"s":"thesis","c":"presentation","t":"논문 발표 PPT 템플릿","u":"학위논문 심사·학회 발표·랩미팅","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243024","lp":"https://www.latpeed.com/products/awsug","k":"thesis","inc":["PPT 슬라이드 116장 × 3가지 색(편집 가능한 PPTX 파일 3개, 16","학회 포스터 A0 세로 1장 × 3가지 색(PDF 3개, 편집용 HTML 3개)","AI 편집용 HTML"],"o":31,"n":116,"col":3,"r":"16:9","pv":5,"d":"학위논문 본심사(41장), 학위논문 계획서(11장), 학회 구두 발표(17장), 랩미팅(6장), 저널 클럽(7장), 교수 임용 공개 발표(9장)를 발표 상황별 파트로 나누고, 공통 · 부록 18장과 그림 모음 7장을 더해 116장입니다. 발표 하나에는 맞는 파트 하나를 골라 쓰시면 됩니다."},{"s":"lecture","c":"presentation","t":"교육 강의 PPT 템플릿","u":"직무교육·법정의무교육·온라인강의","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243023","lp":"https://www.latpeed.com/products/s-Etj","k":"","inc":["PPT 슬라이드 108장 × 3가지 색(편집 가능한 PPTX, 16","AI 편집용 HTML","수강생 배포본 PDF 3개"],"o":32,"n":108,"col":3,"r":"16:9","pv":5,"d":"기업 직무교육(30장, 엑셀 실무 50분), 법정 의무교육(24장, 정기 안전보건교육 60분), 학교 · 학원 수업(22장, 중학교 과학 45분), 온라인 라이브 강의(14장, 업무 메일 60분)를 강의 종류별 파트로 나누고, 어느 강의에나 끼워 쓰는 공통 · 부록 18장을 더해 108장입니다. 강의 하"},{"s":"bmat84","c":"fun","t":"병맛 PPT 템플릿 84장","u":"화면전환 효과음 15장 송년회 생일","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243017","lp":"https://www.latpeed.com/products/OG_yr","k":"","inc":[],"o":33,"n":84,"col":0,"r":"16:9","pv":5,"d":"무지개 3D 워드아트, 슬라이드마다 다른 화면 전환, 차례로 날아드는 애니메이션, 팡파르 · 박수 · 드럼롤 효과음까지. PowerPoint 효과를 모두 담은 발표 슬라이드 84장입니다. 송년회 · 생일 · 장기자랑 · 송별회 · PPT 파티에서 지금 보시는 구성 그대로 쓰세요."},{"s":"bmat96","c":"fun","t":"생일 축하 PPT 템플릿","u":"손그림 96점 효과음 11개 송년회","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913243016","lp":"https://www.latpeed.com/products/JlKPX","k":"","inc":[],"o":34,"n":96,"col":0,"r":"16:9","pv":5,"d":"경축! 축하 자리는 이걸로 준비 끝. 병맛 PPT 템플릿 2: 축하 편입니다. 생일 · 송년회 시상 · 송별회 · 스승의 날 · 승진 · 결혼 · 개업 · 근속 기념까지, 축하 자리마다 꺼내 쓰는 발표 슬라이드 96장입니다. 슬라이드마다 손그림이 한 점씩, 그 그림을 그린 사람이 덧붙인 손글씨 한 줄까지"},{"s":"quiz142","c":"fun","t":"송년회 퀴즈 PPT 142장","u":"시험지 문제지 답안지 성적표","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913227633","lp":"https://www.latpeed.com/products/BtQ1T","k":"quiz","inc":[],"o":35,"n":142,"col":0,"r":"16:9 · A4","pv":5,"d":"송년회 · 워크숍 · 생일 · 송별회 · 친구 모임 · MT · 가족 모임에서 다 같이 푸는 레크리에이션 퀴즈 슬라이드입니다. 수능 문제지 형식을 그대로 따라 하고, 문제는 「회의는 왜 5분만 하자고 하면 47분이 될까」처럼 누구나 겪어 본 일로 채웠습니다. 실제 수험 자료가 아니라 행사에서 함께 푸는 "},{"s":"xfile108","c":"fun","t":"송별회 PPT 템플릿 108장","u":"청문회·재판 형식, 생일·송년회에도","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913227632","lp":"https://www.latpeed.com/products/Zk5ct","k":"xfile","inc":[],"o":36,"n":108,"col":0,"r":"16:9 · A4","pv":5,"d":"송별회 · 생일 · 송년회 · 친구 모임에서 주인공을 피고인 · 증인석에 세우고, 다들 아는 하찮은 혐의를 청문회 · 재판 형식으로 진지하게 따지는 슬라이드입니다. 판결문의 「양형의 이유」에서 그 사람의 고마운 점을 짚어 축하 · 송별 인사로 끝납니다. 예시 속 모임 · 사람 · 사건은 모두 지어낸 것입"},{"s":"docu102","c":"fun","t":"생일 PPT 템플릿 102장","u":"다큐멘터리 형식, 송별·연말 모임에도","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913227631","lp":"https://www.latpeed.com/products/b3CRs","k":"docu","inc":[],"o":37,"n":102,"col":0,"r":"16:9","pv":5,"d":"송별회 · 생일 · 연말 모임에서 주인공 한 사람의 이야기를 다큐멘터리처럼 띄우는 슬라이드입니다. 「알람 5번, 양말 1짝, 놓친 버스 딱 1대」처럼 누구나 겪는 하루를 다큐의 무게로 담았습니다. 주인공 이름과 사진, 주변 사람의 한마디만 바꾸면 그 사람의 다큐가 됩니다."},{"s":"animal124","c":"fun","t":"동물 직장인 PPT 템플릿","u":"업무보고 4편·사내행사 3편 124장","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913227628","lp":"https://www.latpeed.com/products/C3Rz6","k":"animal","inc":[],"o":38,"n":124,"col":0,"r":"16:9","pv":5,"d":"주간 업무보고부터 송년회까지, 회사에서 쓰는 슬라이드 124장입니다. 내용은 결론 문장 · 근거 숫자 · 출처 줄을 갖춘 업무 보고서이고, 빈자리마다 흰 테두리를 두른 동물 직장인(고양이 · 시바견 · 너구리 · 수리부엉이 · 다람쥐 · 산양 · 오소리)이 스티커로 붙어 있습니다."},{"s":"fandom100","c":"fun","t":"최애 발표회 PPT 100장","u":"아이돌·애니·배우·밴드 영업 슬라이드","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913227630","lp":"https://www.latpeed.com/products/hKJzc","k":"fandom","inc":[],"o":39,"n":100,"col":0,"r":"16:9 · A4","pv":5,"d":"친구 · 동아리 · 팬 모임에서 각자 최애를 10분씩 소개하는 「최애 발표회」 슬라이드입니다. 입장 공지부터 빙고 · 밸런스 게임, 발표 4개, 쉬는 시간, 하트 스티커 투표, 「오늘의 영업왕」 시상식, 단체 사진까지 하루 저녁 모임 하나를 처음부터 끝까지 담았습니다."},{"s":"fandom-girl","c":"fun","t":"걸그룹 영업 PPT 100장","u":"그룹·멤버·무대 소개 발표 슬라이드","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913227629","lp":"https://www.latpeed.com/products/YEAWO","k":"","inc":[],"o":40,"n":100,"col":0,"r":"16:9 · A4","pv":5,"d":"친구 모임 · 동아리 · 오타쿠 발표회에서 최애 걸그룹 한 팀을 소개하는 발표 슬라이드입니다. 그룹 소개부터 멤버 한 사람 한 사람, 앨범 · 응원법 · 명무대, 굿즈와 생일카페, 투표와 입덕 축하 인증서까지 발표 한 편을 처음부터 끝까지 담았습니다. 예시는 가상 걸그룹 DIALOVE(4인조)로 채워 두"},{"s":"fandom-anime","c":"fun","t":"애니 덕질 PPT 140장","u":"작품·캐릭터·굿즈 소개, 과제 발표도","pr":10000,"nv":"https://smartstore.naver.com/woojufactory/products/13913227627","lp":"https://www.latpeed.com/products/PJ8wA","k":"","inc":[],"o":41,"n":140,"col":0,"r":"16:9 · A4","pv":5,"d":"애니 · 만화 · 게임의 최애 캐릭터와 작품을 친구들에게 소개할 때 쓰는 PPT 템플릿 140장입니다. 작품 소개, 캐릭터 한 사람 한 사람, 명장면, 굿즈 · 가챠 · 콜라보 카페 · 성지순례 같은 덕질 생활, 퀴즈와 투표 슬라이드에 모두 예시가 들어 있습니다. 예시는 가상 TV 애니 「오전 2시의 무"},{"s":"skill-intro","c":"ai-skill","t":"회사소개서 작성 AI 도구","u":"받는 사람 맞춤 소개서 슬라이드 Claude·Codex","pr":30000,"nv":"https://smartstore.naver.com/woojufactory/products/13913900499","lp":"https://www.latpeed.com/products/tRci1","k":"","inc":[],"o":42,"n":0,"col":0,"r":"","pv":5,"d":"회사 · 서비스 자료를 주시면 소개서 슬라이드를 만들어 드립니다. 템플릿이 아닙니다. 받는 사람에 맞는 차례 짜기, 장마다 크게 둘 것 정하기, 빈 칸 채우기를 AI(Claude)가 합니다."},{"s":"skill-report","c":"ai-skill","t":"보고서 슬라이드 AI로 만들기","u":"결론부터, 표는 차트로 자동 완성","pr":30000,"nv":"https://smartstore.naver.com/woojufactory/products/13913900500","lp":"https://www.latpeed.com/products/kaiC8","k":"","inc":[],"o":43,"n":0,"col":0,"r":"","pv":5,"d":"지표 표와 분석 메모를 주시면 보고 슬라이드를 만들어 드립니다. 템플릿이 아닙니다. 표를 차트로 그리기, 장마다 결론 정하기, 출처 달기를 AI(Claude)가 합니다."},{"s":"skill-talk","c":"ai-skill","t":"발표 자료 AI로 만들기","u":"원고로 슬라이드 + 발표자 노트까지","pr":30000,"nv":"https://smartstore.naver.com/woojufactory/products/13913900501","lp":"https://www.latpeed.com/products/m0fY3","k":"","inc":[],"o":44,"n":0,"col":0,"r":"","pv":5,"d":"발표 원고를 주시면 발표 슬라이드와 발표자 노트를 함께 만들어 드립니다. 템플릿이 아닙니다. 장 나누기, 장마다 크게 둘 것 정하기, 말할 내용 정리를 AI(Claude)가 합니다."},{"s":"skill-screen","c":"ai-skill","t":"화면 설계서 AI로 만들기","u":"상태·정책까지 채운 스토리보드","pr":30000,"nv":"https://smartstore.naver.com/woojufactory/products/13913900502","lp":"https://www.latpeed.com/products/0YLdp","k":"","inc":[],"o":45,"n":0,"col":0,"r":"","pv":5,"d":"기획 자료를 주시면 화면 설계서 슬라이드를 만들어 드립니다. 템플릿이 아닙니다. 화면 그리기, 번호 달기, 화면마다 상태와 정책 옮겨 적기를 AI(Claude)가 합니다."},{"s":"skill-bizplan","c":"ai-skill","t":"사업계획서 작성 AI 도구","u":"제품이 잘 보이는 IR 슬라이드 Claude·Codex","pr":30000,"nv":"https://smartstore.naver.com/woojufactory/products/13913900503","lp":"https://www.latpeed.com/products/vG0Di","k":"","inc":[],"o":46,"n":0,"col":0,"r":"","pv":5,"d":"사업 자료를 주시면 제품이 잘 보이는 사업계획서 · IR 슬라이드를 만들어 드립니다. AI 에게 그냥 맡기면 문제 · 시장 · 경쟁 분석이 글 카드로 이어지고, 제품은 한두 장에 그칩니다."},{"s":"skill-portfolio","c":"ai-skill","t":"AI 포트폴리오 만들기","u":"Claude·Codex로 직군별 슬라이드 완성","pr":30000,"nv":"https://smartstore.naver.com/woojufactory/products/13913900504","lp":"https://www.latpeed.com/products/ueyCy","k":"","inc":[],"o":47,"n":0,"col":0,"r":"","pv":5,"d":"이력과 프로젝트 자료를 주시면 포트폴리오 슬라이드를 만들어 드립니다. 템플릿이 아닙니다. 칸 채우기, 넘치는 글 줄이기, 숫자를 차트로 다시 그리기를 AI(Claude)가 합니다."},{"s":"shortform","c":"ai-skill","t":"숏폼 AI 제작 자동화","u":"릴스 주소와 사진만 주면 완성","pr":100000,"nv":"https://smartstore.naver.com/woojufactory/products/13913900498","lp":"https://www.latpeed.com/products/NoUca","k":"","inc":[],"o":48,"n":0,"col":0,"r":"","pv":5,"d":"아래 움직이는 그림은 판매 영상을 GIF로 줄인 것이라 소리가 없고 화질이 원본보다 낮습니다. ① 3D 시안(Blender)으로 동작을 먼저 잡고, 그 시안대로 AI가 생성한 결과입니다."}];
+const UPR=[{"s": "up-resume5", "c": "career", "t": "이력서 양식 경력기술서 예시 템플릿 5종", "u": "", "pr": 10000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "레이아웃이 다른 이력서 템플릿 5종과, 디자인마다 같은 모양의 경력기술서가 들어 있는 A4 17쪽 템플릿입니다. 컬러 헤더형 · 카드형 · 인사말형 · 이름 강조형 · 표형 가운데 지원하는 곳과 내 경력에 어울리는 디자인을 골라 쓰시면 됩니다. PowerPoint 에서 바로 고치는 PPTX(글 상자), PDF, AI 에게 맡겨 고쳐 쓰는 AI 편집용 HTML 을 함께 드립니다.", "rel": "2026-12-15"}, {"s": "up-minimal-page", "c": "presentation", "t": "심플 PPT 템플릿 회의자료/프로젝트 공유용", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "할 일과 일정이 한눈에 보이는 회의 자료를 글과 숫자만 바꿔 만듭니다. 회의 중 질문이 나오면 탭을 눌러 보드, 타임라인, 캘린더로 바로 이동합니다. 16:9 슬라이드 121장과 AI 편집용 HTML, 그림 111개, 글꼴, 사용 안내서를 드립니다.", "rel": "2026-12-16"}, {"s": "up-clean-business", "c": "presentation", "t": "깔끔한 PPT 템플릿 비즈니스 발표용 보고용", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "발표용으로 발표하고 보고용으로 제출하세요. 같은 내용이 2가지 레이아웃으로 100장씩 있습니다. 제안 발표, 실적 보고, 회사 소개를 내용과 숫자만 바꿔 준비할 수 있습니다. PPTX, AI 편집용 HTML, 3D 일러스트 35개, 글꼴, 사용 안내서를 함께 드립니다.", "rel": "2026-12-17"}, {"s": "up-allinone-docs10", "c": "presentation", "t": "회사 PPT 템플릿 실무 올인원 문서 10종", "u": "", "pr": 33000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "기획서, 주간 보고, 제안서, 회의록까지 완성된 예시에서 내용만 바꿔 쓰는 회사 문서 10종 16:9 PPT 템플릿입니다. 디자인 6가지에 130장씩, 모두 780장입니다. PPTX, AI 편집용 HTML, 사진 14장, 글꼴, 사용 안내서를 함께 드립니다.", "rel": "2026-12-18"}, {"s": "up-local-plan", "c": "proposal", "t": "소상공인 사업계획서 PPT 템플릿 (로컬 창업 편)", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "로컬 창업 지원사업 발표평가에 쓰는 편집 가능한 사업계획서 PPT 템플릿 138장입니다(본문 123장). 지역 이야기 · 상권 · 고객 · 메뉴 · 공간 · 운영 · 매출 산출 · 지역 연계처럼 동네 가게 발표에 필요한 파트 12개로 나뉘어 있습니다. 예시는 가상의 동네 빵집 「들녘제빵소」 한 곳으로 이어지고, 사진 원본과 AI 에게 맡겨 고칠 수 있는 HTML 원본을 함께 드립니다.", "rel": "2026-12-19"}, {"s": "up-consulting-proposal", "c": "proposal", "t": "컨설팅 · 전략 제안서 PPT 템플릿", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "고객사에 과제를 제안하는 컨설팅 · 전략 제안서 PPT 템플릿 145장입니다(본문 123장 · 부록 4장). 제안 요약부터 고객사 이해, 문제 구조화, 시장 · 성과 진단, 전략 · 실행 로드맵, 수행 계획 · 비용까지 파트 15개가 제안서 한 편의 순서로 이어집니다. 예시는 가상의 초음파 장비 제조사 해외 진출 과제 하나로 이어져 있고, 사진 원본과 AI 에게 맡겨 고칠 수 있는 HTML 원본을 함께 드립니다.", "rel": "2026-12-20"}, {"s": "up-policy-report", "c": "proposal", "t": "성과보고서 PPT 템플릿 공공기관 정책사업 결과보고서", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "지역별 실적부터 미달 원인, 내년 과제까지 보고하는 슬라이드 148장. 2026년 7월 행정구역 개편을 반영한 시군구 지도, 색만 바꿔 쓰세요. 성과 공유회, 의회 보고, 성과평가, 결과보고서까지 파일 하나로 준비하세요.", "rel": "2026-12-21"}, {"s": "up-infographic-diagram", "c": "presentation", "t": "PPT 다이어그램 템플릿 입체 도식 인포그래픽", "u": "", "pr": 12000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "글만 가득한 보고서를 한눈에 보이게 바꾸는 입체 다이어그램 템플릿입니다. 조직도, 일정표, 비교표, 분석표까지 구성이 다른 다이어그램 136종이 있습니다. 글자, 색상, 크기를 PowerPoint에서 클릭해 수정할 수 있습니다.", "rel": "2026-12-22"}, {"s": "up-chart-collection", "c": "presentation", "t": "그래프 차트 PPT 템플릿 데이터 리포트/보고서용", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "중요한 숫자가 먼저 보이는 차트 슬라이드 130장입니다. 표에서 숫자만 바꾸면 차트도 바뀝니다. 밝은 색 1가지, 어두운 색 3가지 중에 골라 쓸 수 있습니다.", "rel": "2026-12-23"}, {"s": "up-growth-bizplan", "c": "proposal", "t": "초기창업패키지 창업도약패키지 사업계획서 PPT 템플릿", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "2026 창업도약패키지 사업계획서 양식 순서 그대로 만든 발표평가 PPT 템플릿 117장. 본문 슬라이드 왼쪽에 양식 번호와 평가지표가 있어, 지금 몇 번 칸 얘기인지 바로 보여요. 실적 요약, 사업화 성과, 협약 기간 매출, 사업비 산출 근거와 증빙 슬라이드까지 들어 있어요.", "rel": "2026-12-24"}, {"s": "up-portfolio-dev", "c": "career", "t": "개발자 포트폴리오 PPT 템플릿 AI 활용 사례편", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "AI 를 어디에 쓰고 무엇이 달라졌는지 보여 주는 개발자 이직 · 취업 포트폴리오 PPT 템플릿 120장이에요. AI 활용 경험 슬라이드 16장과 AI 기능(LLM)을 만든 경험 슬라이드 9장이 들어 있어요. 3년 차 백엔드 개발자 예시라 이름과 숫자만 바꾸면 바로 낼 수 있고, 작성 가이드 PDF 15쪽이 함께 있어요.", "rel": "2026-12-25"}, {"s": "up-portfolio-career", "c": "career", "t": "경력직 포트폴리오 PPT 템플릿 AI 업무 사례편", "u": "", "pr": 15000, "nv": "", "lp": "", "k": "", "inc": [], "o": 0, "r": "16:9", "pv": 6, "d": "AI 로 줄인 시간과 직접 확인한 것을 업무 문서로 보여 주는 경력직 이직 포트폴리오 PPT 템플릿 133장이에요. AI 활용 슬라이드 32장이 들어 있고, 인사 7년 차 예시에 영업 · 재무 · 생산관리 직무 파트가 함께 있어요. 이름과 숫자만 바꾸면 바로 낼 수 있고, 작성 가이드 PDF 9쪽이 함께 있어요.", "rel": "2026-12-26"}];
+{const KX={itpublic132:'itpub',itprivate128:'itpriv','mkt-launch104':'mktlaunch','mkt-beauty120':'mktbeauty','mkt-fintech121':'mktfin','marketer-pf':'marketer',govtask139:'govmid',newyear:'newyr',
+ 'up-consulting-proposal':'consult','up-policy-report':'policy','up-chart-collection':'chart','up-growth-bizplan':'growth','up-portfolio-career':'pfcar'};
+ [...PR,...UPR].forEach(p=>{if(!p.k&&KX[p.s])p.k=KX[p.s]});UPR.forEach(p=>p.pv=0)}
+const BY=Object.fromEntries([...PR,...UPR].map(p=>[p.s,p]));window.PR_=PR;{const t=document.getElementById('nmT');t.dataset.n=PR.length;t.firstChild.textContent=PR.length}
+const KS=Object.fromEntries([...PR,...UPR].filter(p=>p.k).map(p=>[p.k,p.s]));
+const CN={season:'시즌 행사',career:'취업 · 포트폴리오',proposal:'제안서 · 사업계획서',presentation:'발표 · 보고',fun:'모임 · 재미','ai-skill':'AI 슬라이드 스킬'};
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const G=window.gsap,ST=window.ScrollTrigger;
+const $=s=>document.querySelector(s);
+const src=(k,j)=>`s2/${k}-${j}.webp`;
+const won=n=>n?n.toLocaleString('ko-KR')+'원':'무료';
+const url=s=>`https://ysoon4819-dot.github.io/t/${s}/`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const isAI=p=>p.c==='ai-skill';
+const N7=new Set(['fandom','itpub','itpriv','mktlaunch','mktbeauty','mktfin','marketer','govmid','newyr','consult','growth','policy','pfcar','chart']),NS=k=>N7.has(k)?7:9;
+const isNarrow=innerWidth<760;
+const rel=p=>{const [,m,d]=p.rel.split('-').map(Number);return `${m}월 ${d}일 출시`};
+const metaT=p=>p.rel?rel(p)+' 예정':isAI(p)?'템플릿 아님 · Claude · Codex':[p.n?p.n+'장':'',p.r,p.col?p.col+'색':''].filter(Boolean).join(' · ');
+
+/* ---------- 기기 화면 속 장표 ---------- */
+function screen(el,list,ms,onTick){
+  el.innerHTML=list.map(([k,j],i)=>`<img src="${src(k,j)}" alt="${esc(BY[KS[k]].t)} ${j+1}번째 장"${i?' loading="lazy"':''}>`).join('');
+  const ims=[...el.children];let i=0;
+  const set=n=>{i=n;ims.forEach((m,x)=>m.classList.toggle('on',x===i));const k=list[i][0];el.dataset.pv=KS[k];el.setAttribute('aria-label',BY[KS[k]].t+' 미리 보기');onTick&&onTick(i)};
+  set(0);if(!RM&&ms)setInterval(()=>set((i+1)%ims.length),ms);
+}
+function editor(id,keys,ms){
+  const L=keys.flatMap(k=>[0,1,2,3,4].map(j=>[k,j])),R=$('#'+id+'R'),T=$('#'+id+'T');let dk=null;
+  screen($('#'+id),L,ms,i=>{const [k,j]=L[i];if(k!==dk){dk=k;T.textContent=BY[KS[k]].t+'.pptx';R.innerHTML=[0,1,2,3,4].map(x=>`<figure><span>${x+1}</span><img src="${src(k,x)}" alt="" loading="lazy"></figure>`).join('')}
+    [...R.children].forEach((f,x)=>f.classList.toggle('on',x===j))});
+}
+editor('slA',['consult','itpub','mktfin','growth','policy'],2400);
+editor('slB',['award','pfcar','chart','xmas','influ'],2400);
+const C9=Array.from({length:7},(_,j)=>['mktfin',j]);
+screen($('#slC'),C9,2200,i=>{$('#slCc').textContent=`${i+1} / 7`;const b=$('#slCb');b.style.transition='none';b.style.width=(i/7*100)+'%';requestAnimationFrame(()=>{b.style.transition=RM?'none':'width 2.2s linear';b.style.width=((i+1)/7*100)+'%'})});
+$('#uiR').innerHTML=[0,1,2,3,4,5,6,7].map(j=>`<figure><img src="${src('itpub',j%7)}" alt="공공 정보화사업 제안서 ${j+1}번째 장" loading="lazy">${j+1}</figure>`).join('');
+$('#pop').insertAdjacentHTML('beforeend',['시상식','포트폴리오','제안서','송년회','발표'].map(w=>`<button type="button" data-q="${w}">${w}</button>`).join(''));
+
+
+/* ---------- 템플릿 목록 ---------- */
+const buy=(p,big)=>p.rel?(big?`<span class="pill dis">${rel(p)} 예정</span>`:`<span class="lk dis">${rel(p)} 예정</span>`):big?`<a class="pill" href="${esc(p.lp)}" rel="nofollow">${p.pr?'래피드에서 구매':'래피드에서 받기'}</a>${p.nv?`<a class="pill lt" href="${esc(p.nv)}" rel="nofollow">스마트스토어에서 구매</a>`:''}`
+  :`<a class="lk" href="${esc(p.lp)}" rel="nofollow">${p.pr?'래피드에서 구매':'래피드에서 받기'}</a>${p.nv?`<a class="lk" href="${esc(p.nv)}" rel="nofollow">스마트스토어</a>`:''}`;
+const TH=new Set(["allinone500", "animal124", "bid102", "bmat84", "bmat96", "bold100", "christmas", "christmas50", "dark3", "deepgreen", "docu102", "ebook-pf", "fandom-anime", "fandom-girl", "fandom100", "govtask139", "influencer-pf", "itfinance128", "itprivate128", "itpublic132", "lecture", "marketer-pf", "mkt-ad105", "mkt-beauty120", "mkt-fintech121", "mkt-launch104", "modern100", "newyear", "page", "pm-bundle", "pm164", "portfolio500", "quiz142", "shortform", "skill-bizplan", "skill-intro", "skill-portfolio", "skill-report", "skill-screen", "skill-talk", "statement100", "thesis", "up-allinone-docs10", "up-chart-collection", "up-clean-business", "up-consulting-proposal", "up-growth-bizplan", "up-infographic-diagram", "up-local-plan", "up-minimal-page", "up-policy-report", "up-portfolio-career", "up-portfolio-dev", "up-resume5", "xfile108", "xmasparty124", "yearend", "yearend-award", "yearend-chrome"]),img=s=>TH.has(s)?`t/${s}.jpg`:`r/${s}.jpg`;
+const card=p=>`<article class="tc${TH.has(p.s)?' th':''}${isAI(p)?' ai':''}" style="--im:url(${img(p.s)})"><button class="tc-i" type="button" data-pv="${p.s}" aria-label="${esc(p.t)} 미리 보기"><img src="${img(p.s)}" alt="${esc(p.t)} 썸네일" loading="lazy">${p.rel?`<span class="bd nw">${rel(p)}</span>`:''}${p.pr===0?'<span class="bd">무료</span>':isAI(p)?'<span class="bd">AI 도구</span>':''}</button>
+  <div class="tc-c"><span class="ico sm" aria-hidden="true">얌</span><div><h3>${p.rel?esc(p.t):`<a href="${url(p.s)}">${esc(p.t)}</a>`}</h3><p>${esc(CN[p.c])} · ${esc(metaT(p))}</p></div><em>${won(p.pr)}</em></div><div class="tc-b">${buy(p)}</div></article>`;
+const ALLP=PR,cats=[['all','전체',ALLP.length],...Object.keys(CN).map(k=>[k,CN[k],ALLP.filter(p=>p.c===k).length])];
+$('#shCats').innerHTML=cats.map(([k,n,c])=>`<button role="tab" type="button" data-c="${k}" aria-selected="${k==='all'}">${esc(n)}<sup>${c}</sup></button>`).join('');
+const NOTE={'ai-skill':'PPT 템플릿이 아닙니다. Claude · Codex 에 설치해 자료를 주면 슬라이드를 만들어 주는 스킬과 사용법 전자책입니다.'};
+const SK='yamsoon-shop-v3';let F={c:'all',free:false,sort:'o',q:''},more=false,LIST=[];
+try{F={...F,...JSON.parse(localStorage.getItem(SK)||'{}'),q:''}}catch(e){}
+const grid=$('#shGrid'),nm=x=>String(x).toLowerCase().replace(/[\s·,]/g,''),FIRST=12;
+const FEAT=['newyear','portfolio500','bid102','modern100','pm164','bizplan120','quiz142','allinone500'],rk=p=>{const i=FEAT.indexOf(p.s);return i<0?99:i};
+function shop(anim){
+  const q=nm(F.q);
+  let L=PR.filter(p=>(F.c==='all'||p.c===F.c)&&(!F.free||p.pr===0)&&(!q||nm(p.t+p.u+CN[p.c]).includes(q)));
+  L=[...L].sort(F.sort==='lo'?(a,b)=>a.pr-b.pr||a.o-b.o:F.sort==='hi'?(a,b)=>b.pr-a.pr||a.o-b.o:(a,b)=>rk(a)-rk(b)||a.o-b.o);
+  LIST=L;const cut=!more&&F.c==='all'&&!F.free&&!q&&L.length>FIRST,V=cut?L.slice(0,FIRST):L;
+  grid.innerHTML=V.length?V.map(card).join(''):`<p>「${esc(F.q)}」에 맞는 상품이 없습니다. 분류에서 골라 보세요.</p>`;
+  const mb=$('#shMore');mb.hidden=!cut;mb.textContent=`나머지 ${L.length-FIRST}종 더 보기`;
+  $('#shCount').textContent=L.length;
+  const qe=$('#shQ');qe.hidden=!q;if(q)qe.innerHTML=`「${esc(F.q)}」 찾은 결과 ${L.length}종 <button type="button" id="qClr">검색 지우기</button>`;
+  const ne=$('#shNote');ne.hidden=!NOTE[F.c];ne.textContent=NOTE[F.c]||'';
+  document.querySelectorAll('#shCats button').forEach(b=>b.setAttribute('aria-selected',b.dataset.c===F.c&&!F.free));
+  $('#shFree').checked=F.free;$('#shSort').value=F.sort;$('#q2').value=F.q;
+  try{localStorage.setItem(SK,JSON.stringify({c:F.c,free:F.free,sort:F.sort}))}catch(e){}
+  if(anim&&G&&!RM)G.from(grid.children,{y:24,opacity:0,duration:.5,ease:'power2.out',stagger:.02,clearProps:'all'});
+  if(ST)requestAnimationFrame(()=>ST.refresh());
+}
+const toShop=()=>{const el=$('#shop');if(window._lenis)window._lenis.scrollTo(el,{offset:-52});else el.scrollIntoView({behavior:RM?'auto':'smooth'})};
+const go=(o)=>{Object.assign(F,{q:'',free:false,c:'all'},o);more=false;shop(false);toShop()};
+$('#shCats').addEventListener('click',e=>{const b=e.target.closest('button');if(b){F.c=b.dataset.c;F.free=false;more=false;shop(true)}});
+$('#shFree').addEventListener('change',e=>{F.free=e.target.checked;shop(true)});
+$('#shSort').addEventListener('change',e=>{F.sort=e.target.value;shop(true)});
+$('#shMore').addEventListener('click',()=>{more=true;const n=grid.children.length;shop(false);if(G&&!RM)G.from([...grid.children].slice(n),{y:24,opacity:0,duration:.5,ease:'power2.out',stagger:.02,clearProps:'all'})});
+let qt;$('#q2').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{F.q=e.target.value.trim();more=false;shop(false)},200)});
+$('#srch2').addEventListener('submit',e=>{e.preventDefault();F.q=$('#q2').value.trim();shop(false)});
+$('#srch').addEventListener('submit',e=>{e.preventDefault();go({q:$('#q').value.trim()})});
+$('#srch3').addEventListener('submit',e=>{e.preventDefault();go({q:$('#q3').value.trim()})});
+document.addEventListener('click',e=>{
+  if(e.target.id==='qClr'){F.q='';shop(true);return}
+  const w=e.target.closest('[data-q]');if(w){$('#q').value=w.dataset.q;go({q:w.dataset.q});return}
+  const a=e.target.closest('[data-goc]');if(a){e.preventDefault();go({c:a.dataset.goc});return}
+  const f=e.target.closest('[data-free]');if(f){e.preventDefault();go({free:true})}
+});
+shop(false);
+
+/* ---------- 시즌 행사 ---------- */
+const S8=PR.filter(p=>p.c==='season').map(p=>p.s);
+$('#se8').innerHTML=S8.map((s,i)=>{const p=BY[s];return `<button class="tl" type="button" data-pv="${s}" style="--im:url(${img(s)})" aria-label="${esc(p.t)} 미리 보기"><span class="im"><img src="${img(s)}" alt="${esc(p.t)} 썸네일" loading="lazy"></span><span class="no">${i+1}</span><span class="cap"><b>${esc(p.t)}</b><span>${won(p.pr)}</span></span></button>`}).join('');
+const USE=[['yearend-award','상장 수여가 중심인 시상식'],['xmasparty124','마니또와 경품 추첨까지 하는 송년회'],['yearend-chrome','게임과 행운권 추첨이 있는 송년회'],['yearend','짧게 마무리하는 종무식']];
+$('#use').innerHTML=USE.map(([s,u])=>`<p><span>${esc(u)}</span><button type="button" data-pv="${s}">${esc(BY[s].t)} · ${won(BY[s].pr)} ›</button></p>`).join('');
+
+/* ---------- 미리 보기 창 ---------- */
+const pv=$('#pv');let pvS=null,pvFrom=null,pvList=PR;
+function openPv(s,list){
+  const p=BY[s];if(!p)return;pvS=s;if(list)pvList=list;
+  const n=p.k?NS(p.k):0;
+  const sl=Array.from({length:n},(_,j)=>`<img class="w" src="${src(p.k,j)}" alt="${esc(p.t)} 장표 ${j+1}" loading="lazy">`).join('');
+  const dt=Array.from({length:p.pv},(_,j)=>`<img src="p/${p.s}-${j+1}.jpg" alt="${esc(p.t)} 상세 ${j+1}" loading="lazy">`).join('');
+  $('#pvI').innerHTML=(n?`<p class="pv-lb">실제 장표 ${n}장<span class="pv-cn" id="pvN">1 / ${n}</span></p><div class="pv-sl" id="pvSl">${sl}</div><p class="pv-lb">판매 상세 이미지</p>`:'')+dt;$('#pvI').scrollTop=0;$('#pvS').scrollTop=0;
+  const slE=$('#pvSl');if(slE)slE.addEventListener('scroll',()=>{const f=slE.firstElementChild;if(!f)return;const k=Math.round(slE.scrollLeft/(f.offsetWidth+10));$('#pvN').textContent=(Math.min(n-1,k)+1)+' / '+n},{passive:true});
+  $('#pvC').textContent=CN[p.c]||'';$('#pvT').textContent=p.t;$('#pvU').textContent=p.u;$('#pvM').textContent=metaT(p);
+  $('#pvD').textContent=(d=>{const i=d.lastIndexOf('다.');return i>0?d.slice(0,i+2):d})(p.d||'');$('#pvP').textContent=won(p.pr);$('#pvA').innerHTML=buy(p,true);$('#pvL').href=url(p.s);$('#pvL').hidden=!!p.rel;
+  if(pv.hidden){pvFrom=document.activeElement;pv.hidden=false;document.body.classList.add('lock');if(window._lenis)window._lenis.stop();$('#mbar').classList.add('off');
+    const mob=matchMedia('(max-width:760px)').matches;if(G&&!RM){if(mob){G.fromTo('.pv-box',{yPercent:100},{yPercent:0,duration:.42,ease:'power3.out',clearProps:'transform'});G.fromTo('.pv-bg',{opacity:0},{opacity:1,duration:.3})}else G.from('.pv-box',{y:24,opacity:0,scale:.98,duration:.4,ease:'power2.out'})}$('.pv-x').focus({preventScroll:true})}
+}
+function closePv(){if(pv.hidden)return;const mob=matchMedia('(max-width:760px)').matches;if(mob&&G&&!RM){G.to('.pv-box',{yPercent:100,y:0,duration:.28,ease:'power2.in',onComplete:()=>{G.set('.pv-box',{clearProps:'transform'});hidePv()}});G.to('.pv-bg',{opacity:0,duration:.28});return}hidePv()}
+/* 손잡이를 아래로 끌어 닫기 */
+{const h=$('#pvH'),bx=$('.pv-box');let y0=null,dy=0,t0=0;h.addEventListener('pointerdown',e=>{if(e.target.closest('.pv-x'))return;y0=e.clientY;dy=0;t0=performance.now();h.setPointerCapture(e.pointerId)});h.addEventListener('pointermove',e=>{if(y0===null)return;dy=Math.max(0,e.clientY-y0);bx.style.transform=`translateY(${dy}px)`});const up=()=>{if(y0===null)return;y0=null;const v=dy/(performance.now()-t0);if(dy>120||v>.6)closePv();else{bx.style.transition='transform .25s';bx.style.transform='';setTimeout(()=>bx.style.transition='',260)}};h.addEventListener('pointerup',up);h.addEventListener('pointercancel',up)}
+function hidePv(){pv.hidden=true;$('.pv-bg').style.opacity='';$('.pv-box').style.transform='';document.body.classList.remove('lock');if(window._lenis)window._lenis.start();$('#mbar').classList.remove('off');if(pvFrom)pvFrom.focus()}
+function stepPv(d){const L=pvList.length?pvList:PR,i=L.findIndex(p=>p.s===pvS);openPv(L[(i+d+L.length)%L.length].s)}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-pv]');if(t){e.preventDefault();openPv(KS[t.dataset.pv]||t.dataset.pv,t.closest('#shGrid')?LIST:PR);return}if(e.target.closest('[data-x]'))closePv()});
+$('#pvPrev').onclick=()=>stepPv(-1);$('#pvNext').onclick=()=>stepPv(1);
+document.addEventListener('keydown',e=>{if(pv.hidden)return;if(e.key==='Escape')closePv();else if(e.key==='ArrowRight')stepPv(1);else if(e.key==='ArrowLeft')stepPv(-1);else if(e.key==='Tab'){const f=[...pv.querySelectorAll('button,a[href],[tabindex="0"]')].filter(x=>x.offsetParent);const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}});
+
+/* ---------- 후기 · 바닥 ---------- */
+$('#qg').innerHTML=Q.map(([q,n])=>`<p class="q">“${esc(q)}”<small>${esc(n)}</small></p>`).join('');
+$('#fCats').innerHTML=Object.keys(CN).map(k=>`<a href="#shop" data-goc="${k}">${esc(CN[k])}</a>`).join('');
+
+/* ---------- 움직임 ---------- */
+if(G&&ST&&!RM){
+  G.registerPlugin(ST);
+  if(window.Lenis){const lenis=new Lenis({lerp:.1});window._lenis=lenis;lenis.on('scroll',ST.update);G.ticker.add(t=>lenis.raf(t*1000));G.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{if(a.dataset.goc||a.dataset.free||a.dataset.pv)return;a.addEventListener('click',e=>{const el=document.querySelector(a.getAttribute('href'));if(el){e.preventDefault();lenis.scrollTo(el,{offset:-52})}})})}
+  G.from(['#hero .ico','#hero h1'],{y:24,opacity:0,duration:1,ease:'power3.out',stagger:.1});
+  G.from('.dv .mbp',{y:60,opacity:0,duration:1.3,ease:'power3.out',delay:.25});
+  G.from('.dv .ipd',{y:90,opacity:0,duration:1.3,ease:'power3.out',delay:.4});
+  G.fromTo('.dv .ipd',{y:0},{y:-40,ease:'none',scrollTrigger:{trigger:'.dv',start:'top 40%',end:'bottom top',scrub:true}});
+  const up=(sel,o={})=>document.querySelectorAll(sel).forEach(el=>G.from(el,{y:40,opacity:0,duration:1,ease:'power3.out',...o,scrollTrigger:{trigger:el,start:'top 88%'}}));
+  up('#why .cd');up('#shop .hd');up('#guide .gl div',{y:20});up('#rev .q',{y:24});up('#end h2');up('.ed .cd');
+  up('.svc>div');up('.flow li',{y:20});up('.te-t',{y:20});
+
+  /* 단어가 스크롤에 맞춰 밝아지는 문단 */
+  document.querySelectorAll('.hp').forEach(el=>{el.innerHTML=el.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');
+    G.fromTo(el.querySelectorAll('.w'),{opacity:.18},{opacity:1,stagger:.1,ease:'none',scrollTrigger:{trigger:el,start:'top 82%',end:'bottom 42%',scrub:true}})});
+  /* 장표 띠: 계속 흐르고, 스크롤 속도에 따라 빨라지고, 들어올 때 눕혀진 판이 일어섬 */
+  {const rows=[...document.querySelectorAll('.mq-r')].map(r=>{const rv=r.classList.contains('rv');return G.fromTo(r,{xPercent:rv?-50:0},{xPercent:rv?0:-50,duration:70,ease:'none',repeat:-1})});
+   ST.create({trigger:'#mq',start:'top bottom',end:'bottom top',onUpdate:st=>{const v=Math.min(6,1+Math.abs(st.getVelocity())/400);rows.forEach(t=>G.to(t,{timeScale:v,duration:.25,overwrite:true,onComplete:()=>G.to(t,{timeScale:1,duration:1.2})}))}});
+   G.fromTo('.mq-in',{rotateX:28,scale:.86,y:40},{rotateX:0,scale:1,y:0,ease:'none',scrollTrigger:{trigger:'.mq-w',start:'top 95%',end:'top 35%',scrub:true}});
+   G.from('#mq .hd>*',{y:40,opacity:0,duration:1.1,stagger:.12,ease:'power3.out',scrollTrigger:{trigger:'#mq',start:'top 75%'}})}
+  G.from('#se8 .tl',{opacity:0,duration:.8,stagger:.06,ease:'power2.out',scrollTrigger:{trigger:'#se8',start:'top 85%'}});
+  G.from('#shGrid .tc',{y:24,opacity:0,duration:.6,stagger:.03,ease:'power2.out',scrollTrigger:{trigger:'#shGrid',start:'top 88%'}});
+  document.querySelectorAll('.nm b[data-n]').forEach(b=>{const to=+b.dataset.n,sm=b.querySelector('span').outerHTML,o={v:0};ST.create({trigger:b,start:'top 90%',once:true,onEnter:()=>G.to(o,{v:to,duration:1.4,ease:'power3.out',onUpdate:()=>{b.innerHTML=Math.round(o.v)+sm}})})});
+
+  // 숫자
+  document.querySelectorAll('.nm2 b[data-n]').forEach(b=>{const to=+b.dataset.n,sm=b.querySelector('span').outerHTML,o={v:0};ST.create({trigger:b,start:'top 90%',once:true,onEnter:()=>G.to(o,{v:to,duration:1.6,ease:'power3.out',onUpdate:()=>{b.innerHTML=Math.round(o.v)+sm}})})});
+  G.from('.nm2>div',{y:50,opacity:0,stagger:.1,duration:1.1,ease:'power3.out',scrollTrigger:{trigger:'.nm2',start:'top 85%'}});
+  // 히어로 기기: 스크롤하면 맥북이 커지고 태블릿이 먼저 올라감
+  G.fromTo('.dv .mbp',{scale:1},{scale:1.08,transformOrigin:'50% 0',ease:'none',scrollTrigger:{trigger:'.dv',start:'top 60%',end:'bottom top',scrub:true}});
+  // 맞춤 제작: 고정된 채 작업물이 가로로 지나감
+  const tr=$('#hsT');
+  G.to(tr,{x:()=>-(tr.scrollWidth-innerWidth),ease:'none',scrollTrigger:{trigger:'#hsW',start:'center center',end:()=>'+='+(tr.scrollWidth-innerWidth),pin:'#custom',scrub:true,anticipatePin:1,invalidateOnRefresh:true}});
+  document.querySelectorAll('.dk,.te').forEach(sec=>ST.create({trigger:sec,start:'top 52px',end:'bottom 52px',onToggle:x=>$('.ln').classList.toggle('on-dk',x.isActive)}));
+  ST.create({trigger:'#hero',start:'bottom 70%',onEnter:()=>$('#mbar').classList.add('on'),onLeaveBack:()=>$('#mbar').classList.remove('on')});
+  ST.create({trigger:'#end',start:'top 80%',end:'bottom top',onToggle:s=>$('#mbar').classList.toggle('off',s.isActive)});
+  addEventListener('load',()=>ST.refresh());
+}else{$('#mbar').classList.add('on');}
+}
+</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
+const stg=document.getElementById('stg'),RM=matchMedia('(prefers-reduced-motion: reduce)').matches,ST=window.ScrollTrigger,PR=window.PR_||[];
+let glOK=false;try{const c=document.createElement('canvas');glOK=!!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){}
+if(!glOK||RM||!ST){stg.classList.add('nogl')}else{try{init()}catch(e){console.error(e);stg.classList.add('nogl')}}
+function init(){
+const cv=document.getElementById('gl'),box=stg.querySelector('.stg-in');
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.setClearColor(0x000000,1);R.localClippingEnabled=true;
+const S=new THREE.Scene();S.fog=new THREE.Fog(0x000000,10,40);
+const cam=new THREE.PerspectiveCamera(35,1,.1,200);
+const TL=new THREE.TextureLoader(),AN=R.capabilities.getMaxAnisotropy();
+let pending=0;const tex=u=>{pending++;const t=TL.load(u,()=>{pending--;dirty=true});t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=AN;return t};
+const W=3.2,H=1.8,TAN=Math.tan(THREE.MathUtils.degToRad(17.5));
+const geo=(cols,rows,i,w=W)=>{const g=new THREE.PlaneGeometry(w,H);if(cols){const c=i%cols,r=Math.floor(i/cols),e=.002,uv=g.attributes.uv;
+  for(let k=0;k<uv.count;k++){const u=e+uv.getX(k)*(1-2*e),v=e+uv.getY(k)*(1-2*e);uv.setXY(k,(c+u)/cols,(rows-r-1+v)/rows)}}return g};
+const mat=(map,o={})=>new THREE.MeshBasicMaterial({map,transparent:true,toneMapped:false,...o});
+const rnd=(s=>()=>(s=Math.imul(s^s>>>15,1|s)+(s+=0x6D2B79F5|0)|0,((s^s>>>14)>>>0)/4294967296))(7);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),seg=(p,a,b)=>cl((p-a)/(b-a)),lerp=(a,b,t)=>a+(b-a)*t;
+const io=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,oc=t=>1-Math.pow(1-t,3);
+/* 표지 49종 */
+const SL=["newyear", "yearend-award", "xmasparty124", "marketer-pf", "influencer-pf", "itpublic132", "up-consulting-proposal", "up-chart-collection", "govfin", "itfinance128", "itprivate128", "mkt-launch104", "yearend-chrome", "mkt-ad105", "mkt-beauty120", "mkt-fintech121", "govtask139", "up-clean-business", "up-growth-bizplan", "up-policy-report", "up-infographic-diagram", "up-local-plan", "up-allinone-docs10", "up-portfolio-career"],NC=SL.length,CR=Math.ceil(NC/6),cov=tex('g/covers.jpg'),HERO=SL.indexOf('yearend-chrome');
+const covers=SL.map((s,i)=>{const m=new THREE.Mesh(geo(6,CR,i),mat(cov));S.add(m);m.userData={ph:rnd()*6.28};return m});
+/* 원통 벽: 표지와 상품 썸네일(판매 중 · 올릴 예정)을 섞어 카메라 둘레에 붙인다 */
+const NW=27,wt=NW?tex('g/wall.jpg'):null,WR=Math.ceil(NW/8);
+const walls=Array.from({length:NW},(_,i)=>{const m=new THREE.Mesh(geo(8,WR,i,H*4/3),mat(wt));S.add(m);m.userData={ph:rnd()*6.28};return m});
+const NW2=112,wt2=NW2?tex('g/wall2.jpg'):null,WR2=Math.ceil(NW2/8);
+const walls2=Array.from({length:NW2},(_,i)=>{const m=new THREE.Mesh(geo(8,WR2,i),mat(wt2));S.add(m);m.userData={ph:rnd()*6.28};return m});walls.push(...walls2);
+const ALL=[...covers,...walls];{const ord=ALL.map((_,i)=>i);for(let i=ord.length-1;i>0;i--){const k=Math.floor(rnd()*(i+1));[ord[i],ord[k]]=[ord[k],ord[i]]}
+  const RW=5,COLS=Math.ceil(ALL.length/RW);ord.forEach((ix,k)=>{ALL[ix].userData.rc=[k%COLS,Math.floor(k/COLS)]});ALL.cols=COLS;ALL.rows=RW}
+let RS=.72,RA=0;const RR=9.2,ringP=(u,cz0,th,rm)=>{const [c,rw]=u.rc,ph=(c-(ALL.cols-1)/2)*RA+(rw%2?RA/2:0)+th,R=RR*rm;
+  return {x:R*Math.sin(ph),y:((ALL.rows-1)/2-rw)*(H*RS+.2),z:cz0-R*Math.cos(ph),ry:-ph,sh:Math.max(.16,Math.pow(Math.max(0,Math.cos(ph)),2.2))}};
+/* 격자 자리: 표지를 가운데 칸에 */
+let GC,GR,slot=[];
+function layoutGrid(){GC=aspect<1?5:7;GR=Math.ceil(NC/GC);const mid=Math.floor(GR/2)*GC+Math.floor(GC/2);
+  const order=SL.map((_,i)=>i).filter(i=>i!==HERO);order.splice(mid,0,HERO);slot=[];order.forEach((ci,k)=>slot[ci]=k)}
+const GS=.42,GA=-.55;
+const gpos=(k)=>{const c=k%GC,r=Math.floor(k/GC),dx=W*GS+.12,dy=H*GS+.12,x=(c-(GC-1)/2)*dx,y=((GR-1)/2-r)*dy;return new THREE.Vector3(x,y*Math.cos(GA)-.2,y*Math.sin(GA))};
+/* 색 4종과 겹 4장 */
+const hero=new THREE.Group();S.add(hero);
+const CT=['night','silver','ice','night'].map(k=>tex('g2/c-'+k+'.jpg'));function CT0(){return CT[0]}
+const colA=new THREE.Mesh(geo(),mat(CT[0])),colB=new THREE.Mesh(geo(),mat(CT[1],{depthWrite:false}));colB.position.z=.002;hero.add(colA,colB);
+const LN=['L0.jpg','L1.webp','L2.webp'],lay=LN.map((n,i)=>{const g=new THREE.Group();const m=new THREE.Mesh(geo(),mat(tex('g2/'+n),{depthWrite:i===0}));m.renderOrder=i*3+1;g.add(m);
+  const fill=new THREE.Mesh(geo(),new THREE.MeshBasicMaterial({color:0x111216,transparent:true,opacity:0,depthWrite:false,toneMapped:false}));fill.renderOrder=i*3;if(i)g.add(fill);
+  const ln=new THREE.LineLoop(new THREE.BufferGeometry().setFromPoints([[-1,1],[1,1],[1,-1],[-1,-1]].map(([a,b])=>new THREE.Vector3(a*W/2,b*H/2,0))),new THREE.LineBasicMaterial({color:0x6f7482,transparent:true,opacity:0}));ln.renderOrder=i*3+2;g.add(ln);
+  g.userData={m,fill,ln};hero.add(g);return g});
+/* 글자 겹 바꾸기: 자르는 면 두 장 */
+const L3b=new THREE.Mesh(geo(),mat(tex('g2/L2b.webp'),{depthWrite:false}));L3b.renderOrder=8;lay[2].add(L3b);
+const cutA=new THREE.Plane(),cutB=new THREE.Plane();lay[2].userData.m.material.clippingPlanes=[cutA];L3b.material.clippingPlanes=[cutB];
+const beam=new THREE.Mesh(new THREE.PlaneGeometry(.035,H*1.08),new THREE.MeshBasicMaterial({color:0xffffff,transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false,toneMapped:false}));beam.renderOrder=9;lay[2].add(beam);
+/* 조명: 색을 따로 칠하지 않고, 지금 보이는 장표를 흐려 뒤로 번지게 한다 */
+const HT=['night','silver','ice','night'].map(k=>tex('g2/h-'+k+'.jpg'));
+const mkGlow=(z,o)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(W*2.6,W*2.6*.75),new THREE.MeshBasicMaterial({map:HT[0],transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,opacity:0,toneMapped:false}));m.position.z=z;m.renderOrder=-1;m.userData.o=o;hero.add(m);return m};
+const glowA=mkGlow(-.25,1),glowB=mkGlow(-.24,1);
+/* 바닥 반사: 장표 아래로 뒤집어 흐리게 */
+const refl=new THREE.Mesh(geo(),new THREE.MeshBasicMaterial({map:CT0(),transparent:true,depthWrite:false,opacity:0,toneMapped:false,alphaMap:(()=>{const c=document.createElement('canvas');c.width=4;c.height=128;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,128);g.addColorStop(0,'#000');g.addColorStop(.55,'#000');g.addColorStop(1,'#555');x.fillStyle=g;x.fillRect(0,0,4,128);return new THREE.CanvasTexture(c)})()}));
+refl.scale.y=-1;refl.position.y=-H-.06;refl.renderOrder=0;hero.add(refl);
+/* 102장 */
+const pt=tex('g2/pages.jpg'),NP=41;
+const pages=Array.from({length:NP},(_,i)=>{const m=new THREE.Mesh(geo(8,6,i),mat(pt,{opacity:0}));m.visible=false;S.add(m);return m});
+/* 글자표 */
+const caps=[...stg.querySelectorAll('.cp')].map(el=>({el,r:el.dataset.r.split(',').map(Number)}));
+const lbl=[...stg.querySelectorAll('.lbl span')],sw=[...stg.querySelectorAll('.sw i')],prog=document.getElementById('prog');
+let aspect=1,vw=1,vh=1,Df=8,Dg=12,dirty=true;
+function size(){vw=box.clientWidth;vh=box.clientHeight;aspect=vw/vh;R.setSize(vw,vh,false);cam.aspect=aspect;cam.updateProjectionMatrix();
+  const frac=aspect<1?.88:.46;Df=Math.max((W/frac)/(2*TAN*aspect),(H/(aspect<1?.34:.5))/(2*TAN));RS=aspect<1?.5:.72;RA=(W*RS+.22)/RR;layoutGrid();const gw=GC*(W*GS+.12),gh=GR*(H*GS+.12)*.85;Dg=Math.max(gw/(2*TAN*aspect)/.98,gh/(2*TAN)/.9);dirty=true}
+size();addEventListener('resize',size);
+let tp=0,pc=0,mx=0,my=0,tmx=0,tmy=0,run=false,t0=performance.now();
+ST.create({trigger:stg,start:'top top',end:'bottom bottom',onUpdate:s=>{tp=s.progress}});
+addEventListener('pointermove',e=>{tmx=e.clientX/innerWidth*2-1;tmy=e.clientY/innerHeight*2-1},{passive:true});
+new IntersectionObserver(es=>{run=es[0].isIntersecting;if(run)requestAnimationFrame(loop)}).observe(stg);
+const V=new THREE.Vector3(),Q=new THREE.Quaternion(),E=new THREE.Euler();
+function loop(now){if(!run)return;requestAnimationFrame(loop);
+  const d=tp-pc;pc+=d*.09;mx+=(tmx-mx)*.05;my+=(tmy-my)*.05;const time=(now-t0)/1000;
+  if(Math.abs(d)<1e-5&&!dirty&&Math.abs(tmx-mx)<1e-3&&Math.abs(tmy-my)<1e-3&&pc>.30&&pc<.8)return;dirty=false;frame(pc,time)}
+function frame(p,time){
+  const narrow=aspect<1;
+  const fF=seg(p,0,.12),fG=io(seg(p,.12,.26)),fL=io(seg(p,.30,.38)),fC=seg(p,.38,.48),fE=io(seg(p,.49,.57)),fT=seg(p,.62,.70),fM=io(seg(p,.73,.79)),fB=io(seg(p,.80,.87)),fK=seg(p,.85,1);
+  /* 카메라 */
+  let cz=lerp(Dg*1.25,Dg*1.16,oc(fF));cz=lerp(cz,Dg,fG);cz=lerp(cz,Df,fL);cz=lerp(cz,Df*1.08,fB);
+  const cy=lerp(0,.35,fG*(1-fL));
+  cam.position.set(mx*.35,cy-my*.2,cz);cam.lookAt(mx*.1,cy*.4,0);S.fog.near=cz+2;S.fog.far=cz+34;
+  /* 표지 */
+  const cz0=Dg*1.25,th=time*.035+fF*.9+fG*.4;
+  const dk=lerp(.3,1,seg(p,.07,.17));
+  walls.forEach(m=>{const u=m.userData,o=1-cl(fG*1.6);m.visible=o>.01&&p<.30;if(!m.visible)return;const rp=ringP(u,cz0,th,1+fG*.5);
+    m.position.set(rp.x,rp.y,rp.z);m.rotation.set(0,rp.ry,0);m.scale.setScalar(RS);m.material.opacity=o;m.material.color.setScalar(rp.sh*lerp(.45,1,fF)*dk)});
+  covers.forEach((m,i)=>{const u=m.userData;if(i===HERO&&p>=.30){m.visible=false;return}
+    const k=slot[i],dl=(k/NC)*.35,g=io(cl((seg(p,.12,.26)-dl)/(1-.35)));
+    const rp=ringP(u,cz0,th,1),gp=gpos(k);m.position.set(lerp(rp.x,gp.x,g),lerp(rp.y,gp.y,g),lerp(rp.z,gp.z,g));
+    m.rotation.set(lerp(0,GA,g),lerp(rp.ry,0,g),0);m.material.color.setScalar(lerp(rp.sh*lerp(.45,1,fF)*dk,1,g));
+    const s=lerp(RS,GS,g);m.scale.setScalar(s);
+    const away=i===HERO?0:fL;m.position.z-=away*3;m.material.opacity=1-away*.88-seg(p,.40,.48)*.12;m.visible=m.material.opacity>.01});
+  /* 고른 한 장 */
+  const show=p>=.30;hero.visible=show;
+  {const t=fC*3,ix=Math.min(2,Math.floor(t)),f=io(cl(t-ix)),e=fE*(1-fM),base=show?fL*(1-e*.75)*(1-fB):0;
+   glowA.material.map=HT[ix];glowB.material.map=HT[ix+1];glowA.material.opacity=base*(1-f)*.95;glowB.material.opacity=base*f*.95;
+   refl.material.map=CT[Math.round(t)%3];refl.material.opacity=base*(1-fT*.6)*.55;refl.visible=refl.material.opacity>.01}
+  if(show){const gp=gpos(slot[HERO]);
+    const e=fE*(1-fM),visH=2*Df*TAN,visW=visH*aspect;
+    const GAP=1.55,TX=-1.0,TZ=.35,stackH=2*GAP*Math.sin(-TX)+(H*Math.cos(TZ)+W*Math.sin(TZ))*Math.cos(-TX),stackW=W*Math.cos(TZ)+H*Math.sin(TZ);
+    const sE=Math.min(1,visH*(narrow?.5:.66)/stackH,visW*(narrow?.62:.42)/stackW);
+    let hx=0,hy=narrow?visH*.16:0,s=lerp(1,sE,e);
+    hx=lerp(0,narrow?-visW*.08:visW*.05,e);hy=lerp(hy,narrow?visH*.17:-visH*.045,e);
+    if(fB>0){const k=lerp(0,16,io(fK)),a=(0-k)*rStep;hx=lerp(hx,rR*Math.sin(a),fB);hy=lerp(hy,-(0-k)*.07+.1,fB);s=lerp(s,PS,fB)}
+    hero.position.set(lerp(gp.x,hx,fL),lerp(gp.y,hy,fL),lerp(gp.z,0,fL)+(fB>0?lerp(0,rR*Math.cos((0-lerp(0,16,io(fK)))*rStep)-rR,fB):0));
+    hero.scale.setScalar(lerp(GS,s,fL));
+    hero.rotation.set(lerp(GA,0,fL)+TX*e,(fB>0?lerp(0,(0-lerp(0,16,io(fK)))*rStep,fB):0),TZ*e);
+    /* 색 */
+    const layered=p>=.49&&p<.79;colA.visible=colB.visible=!layered;lay.forEach(g=>g.visible=layered);
+    if(!layered){if(p<.49){const t=fC*3,ix=Math.min(2,Math.floor(t)),f=io(cl(t-ix));colA.material.map=CT[ix];colB.material.map=CT[ix+1];colB.material.opacity=f;sw.forEach((e,j)=>e.classList.toggle('on',j===Math.round(t)%3))}
+      else{colA.material.map=AFT;colB.material.opacity=0}}
+    lay.forEach((g,i)=>{g.position.z=(i-1)*GAP*e+(i===2?Math.sin(fT*Math.PI)*.18:0);const u=g.userData;u.ln.material.opacity=e*.9;u.fill.material.opacity=e*.96});
+    /* 글자 바꾸기: 왼쪽에서 오른쪽으로 다시 쓰기 */
+    const wx=lerp(-W/2-.05,W/2+.05,io(fT));lay[2].updateMatrixWorld();
+    const n=V.set(1,0,0).applyQuaternion(lay[2].getWorldQuaternion(Q)).normalize(),pnt=lay[2].localToWorld(new THREE.Vector3(wx,0,0));
+    cutA.setFromNormalAndCoplanarPoint(n,pnt);cutB.setFromNormalAndCoplanarPoint(n.clone().negate(),pnt);
+    beam.position.x=wx;beam.material.opacity=Math.sin(fT*Math.PI)*.9;
+    /* 이름표 */
+    lbl.forEach((el,i)=>{const o=seg(p,.53+i*.012,.56+i*.012)*(1-seg(p,.72,.745));el.style.opacity=o;if(o<=0)return;
+      let bx=-9,by=0;for(const [a,b] of [[1,1],[1,-1],[-1,1],[-1,-1]]){const w=lay[i].localToWorld(V.set(a*W/2,b*H/2,0)).project(cam);if(w.x>bx){bx=w.x;by=w.y}}
+      const lx=Math.min((bx*.5+.5)*vw+18,vw-(narrow?54:150));el.style.transform=`translate(${lx}px,${(-by*.5+.5)*vh-12}px)`})}
+  /* 102장 띠 */
+  const kk=lerp(0,16,io(fK));
+  pages.forEach((m,i)=>{if(i===0||fB<=0){m.visible=false;return}const a=(i-kk)*rStep;if(Math.abs(a)>1.7){m.visible=false;return}
+    const rise=io(cl(fB*1.6-Math.abs(i-kk)*.06));m.visible=rise>0;m.material.opacity=rise*(1-cl((Math.abs(a)-1.1)/.6));
+    m.position.set(rR*Math.sin(a),-(i-kk)*.07+.1-(1-rise)*1.2,rR*Math.cos(a)-rR);m.rotation.set(0,a,0);m.scale.setScalar(PS)});
+  /* 글자 */
+  caps.forEach(c=>{const [a,b]=c.r,o=seg(p,a,a+.025)*(1-seg(p,b-.025,b));c.el.style.opacity=o;c.el.style.setProperty('--y',(1-o)*16+'px');c.el.classList.toggle('vis',o>.6)});
+  prog.style.width=(p*100)+'%';
+  R.render(S,cam)}
+const AFT=tex('g2/after.jpg'),PS=.5,rR=7,rStep=(W*PS+.16)/7;
+}
+
+</script>
+</body>
+</html>
