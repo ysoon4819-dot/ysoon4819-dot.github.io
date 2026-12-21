@@ -21,7 +21,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node src/build.mjs
+      # 사이트는 https://yamsoon.io 로 옮겼다. 페이지를 만들지 않고 안내 파일 하나만 올려 모든 주소가 404 가 되게 한다.
+      # 되돌리려면 아래 줄을 node src/build.mjs 로 바꾼다.
+      - run: mkdir -p dist && echo "moved to https://yamsoon.io" > dist/moved.txt
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:
